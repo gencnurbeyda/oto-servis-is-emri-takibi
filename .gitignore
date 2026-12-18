@@ -1,0 +1,52 @@
+## ===== Gizli bilgiler (ASLA repoya girmez) =====
+appsettings.Local.json
+appsettings.*.Local.json
+*.secrets.json
+secrets/
+.env
+DevExpress_License.txt
+
+## ===== Visual Studio / .NET derleme çıktıları =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+[Ll]og/
+[Ll]ogs/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+.vs/
+.vscode/
+*.cache
+*.pdb
+TestResults/
+*.VisualState.xml
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+
+## Veritabanı dosyaları (yerel)
+*.mdf
+*.ldf
+*.ndf
+
+## Kurulum (setup) çıktıları
+Setup/Output/
+*.msi
+
+## İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini

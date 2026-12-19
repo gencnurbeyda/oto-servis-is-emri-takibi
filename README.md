@@ -29,7 +29,7 @@ teslim edilene kadar geçen tüm süreç **iş emri** üzerinden takip edilir:
 - C# / .NET 10, Windows Forms
 - Visual Studio 2026
 - DevExpress WinForms bileşenleri
-- Microsoft SQL Server (LocalDB / Express) + Entity Framework Core
+- PostgreSQL + Entity Framework Core (Npgsql)
 - Anthropic Claude API (yapay zeka)
 - Git & GitHub
 

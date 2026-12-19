@@ -41,9 +41,18 @@ Katmanlı mimari kullanılmıştır:
 src/
  ├─ OtoServis.Entities     → Varlık sınıfları (veri modeli, OOP yapısı)
  ├─ OtoServis.DataAccess   → EF Core, DbContext, Repository'ler, Unit of Work
- ├─ OtoServis.Business     → İş kuralları, doğrulama, servisler    (yakında)
+ ├─ OtoServis.Business     → İş kuralları, servisler, giriş/yetki, gösterge paneli, demo veri
  └─ OtoServis.UI           → DevExpress WinForms arayüzü           (yakında)
+tests/
+ └─ OtoServis.Tests        → xUnit birim + entegrasyon testleri
 ```
+
+**Öne çıkan iş kuralları (Business katmanı):**
+- Şifreler PBKDF2-SHA256 + tuz ile özetlenerek saklanır; giriş hatalarında kullanıcı adı sızdırılmaz.
+- Rol bazlı yetki: usta müşteri/fiyat işlemi yapamaz, personel yönetimi yalnızca yöneticidedir.
+- İş emrine parça eklenince stok düşer; kalem silinince veya iş iptal edilince stok geri eklenir.
+- Bir aracın aynı anda yalnızca bir açık iş emri olabilir; usta atanmadan onarıma geçilemez.
+- Teslim edilmiş / iptal edilmiş iş emri değiştirilemez.
 
 ## ▶️ Kurulum ve Çalıştırma (Geliştirici)
 
@@ -58,6 +67,14 @@ src/
    dotnet ef database update -p src/OtoServis.DataAccess -s src/OtoServis.DataAccess
    ```
 4. `OtoServis.slnx` dosyasını Visual Studio ile açıp çalıştırın.
+
+### 🧪 Testler
+
+```bash
+dotnet test
+```
+Entegrasyon testleri, gerçek veriye dokunmamak için ayrı bir `oto_servis_test` veritabanı oluşturur ve
+test bitince siler.
 
 ## 🗄️ Veritabanı
 

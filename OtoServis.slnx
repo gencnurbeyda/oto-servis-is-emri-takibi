@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/OtoServis.Entities/OtoServis.Entities.csproj" />
+    <Project Path="src/OtoServis.DataAccess/OtoServis.DataAccess.csproj" />
   </Folder>
 </Solution>

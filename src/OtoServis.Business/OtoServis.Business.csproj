@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>OtoServis.Business</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OtoServis.DataAccess\OtoServis.DataAccess.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Test projesi, Business içindeki "internal" üyeleri de görebilsin. -->
+    <InternalsVisibleTo Include="OtoServis.Tests" />
+  </ItemGroup>
+
+</Project>

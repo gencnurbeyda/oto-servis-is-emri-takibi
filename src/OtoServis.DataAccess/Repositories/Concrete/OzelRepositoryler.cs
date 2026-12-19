@@ -49,6 +49,9 @@ public class ParcaRepository(OtoServisDbContext context) : EfRepository<Parca>(c
              .Where(p => p.StokMiktari <= p.KritikStokSeviyesi)
              .OrderBy(p => p.StokMiktari)
              .ToListAsync();
+
+    public Task<bool> IsEmrindeKullanildiMiAsync(int parcaId) =>
+        Context.ParcaKalemleri.AnyAsync(k => k.ParcaId == parcaId);
 }
 
 public class IsEmriRepository(OtoServisDbContext context) : EfRepository<IsEmri>(context), IIsEmriRepository

@@ -27,6 +27,9 @@ public interface IParcaRepository : IRepository<Parca>
 {
     Task<List<Parca>> KategorisiyleListeleAsync();
     Task<List<Parca>> KritikStoktakileriGetirAsync();
+
+    /// <summary>Parça herhangi bir iş emrinde kullanılmış mı? (Kullanılmışsa silinemez.)</summary>
+    Task<bool> IsEmrindeKullanildiMiAsync(int parcaId);
 }
 
 public interface IIsEmriRepository : IRepository<IsEmri>

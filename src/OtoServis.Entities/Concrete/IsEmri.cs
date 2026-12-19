@@ -46,13 +46,20 @@ public class IsEmri : BaseEntity, ITutarHesaplanabilir
     /// <summary>
     /// Yeni iş emri oluşturmanın TEK yolu (Factory Method).
     /// Böylece her iş emri doğru başlangıç durumuyla ve ilk geçmiş kaydıyla doğar.
+    /// acilisTarihi: Normalde boş bırakılır (şu an). Yalnızca geçmiş kayıtların sisteme
+    /// aktarılması (örn. demo verisi) için geriye dönük tarih verilebilir.
     /// </summary>
-    public static IsEmri Olustur(string isEmriNo, int aracId, int danismanId, string sikayet, int girisKilometresi)
+    public static IsEmri Olustur(string isEmriNo, int aracId, int danismanId, string sikayet,
+                                 int girisKilometresi, DateTime? acilisTarihi = null)
     {
         if (string.IsNullOrWhiteSpace(isEmriNo))
             throw new IsKuraliException("İş emri numarası boş olamaz.");
         if (girisKilometresi < 0)
             throw new IsKuraliException("Giriş kilometresi negatif olamaz.");
+        if (acilisTarihi > DateTime.Now)
+            throw new IsKuraliException("Açılış tarihi ileri bir tarih olamaz.");
+
+        var tarih = acilisTarihi ?? DateTime.Now;
 
         var isEmri = new IsEmri
         {
@@ -62,13 +69,14 @@ public class IsEmri : BaseEntity, ITutarHesaplanabilir
             Sikayet = sikayet,
             GirisKilometresi = girisKilometresi,
             Durum = IsEmriDurumu.Kabul,
-            AcilisTarihi = DateTime.Now
+            AcilisTarihi = tarih
         };
 
         isEmri._durumGecmisi.Add(new IsEmriDurumGecmisi
         {
             EskiDurum = null,
             YeniDurum = IsEmriDurumu.Kabul,
+            Tarih = tarih,
             PersonelId = danismanId,
             Not = "Araç servise kabul edildi."
         });
@@ -147,7 +155,11 @@ public class IsEmri : BaseEntity, ITutarHesaplanabilir
     /// <summary>Mevcut durumdan gidilebilecek durumlar (arayüzdeki butonları/menüyü doldurmak için).</summary>
     public IReadOnlyList<IsEmriDurumu> GecilebilecekDurumlar() => IzinliGecisler[Durum];
 
-    public void DurumDegistir(IsEmriDurumu yeniDurum, int? personelId, string? not = null)
+    /// <summary>
+    /// İş emrini yeni duruma taşır. Kural tablosunda olmayan geçişler reddedilir.
+    /// islemTarihi: Normalde boş (şu an); geriye dönük kayıt aktarımı için verilebilir.
+    /// </summary>
+    public void DurumDegistir(IsEmriDurumu yeniDurum, int? personelId, string? not = null, DateTime? islemTarihi = null)
     {
         if (yeniDurum == Durum)
             throw new IsKuraliException("İş emri zaten bu durumda.");
@@ -158,19 +170,24 @@ public class IsEmri : BaseEntity, ITutarHesaplanabilir
         if (yeniDurum == IsEmriDurumu.TeslimEdildi && _kalemler.Count == 0)
             throw new IsKuraliException("Hiç kalem eklenmemiş bir iş emri teslim edilemez.");
 
+        var tarih = islemTarihi ?? DateTime.Now;
+        if (tarih < AcilisTarihi)
+            throw new IsKuraliException("Durum değişikliği, iş emrinin açılış tarihinden önce olamaz.");
+
         _durumGecmisi.Add(new IsEmriDurumGecmisi
         {
             EskiDurum = Durum,
             YeniDurum = yeniDurum,
+            Tarih = tarih,
             PersonelId = personelId,
-            Not = not
+            Not = string.IsNullOrWhiteSpace(not) ? null : not.Trim()
         });
 
         Durum = yeniDurum;
         GuncellemeTarihi = DateTime.Now;
 
         if (yeniDurum == IsEmriDurumu.TeslimEdildi)
-            TeslimTarihi = DateTime.Now;
+            TeslimTarihi = tarih;
     }
 
     // ================= Kalem yönetimi =================

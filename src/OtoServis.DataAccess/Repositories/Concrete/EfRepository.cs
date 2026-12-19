@@ -37,8 +37,12 @@ public class EfRepository<T> : IRepository<T> where T : BaseEntity
     public virtual async Task EkleAsync(T varlik) =>
         await Tablo.AddAsync(varlik);
 
+    /// <summary>
+    /// Yalnızca verilen kaydın kendisini "değişti" olarak işaretler.
+    /// (Tablo.Update() ilişkili tüm nesneleri de güncellemeye çalışırdı; bu yöntem daha güvenli.)
+    /// </summary>
     public virtual void Guncelle(T varlik) =>
-        Tablo.Update(varlik);
+        Context.Entry(varlik).State = EntityState.Modified;
 
     public virtual void Sil(T varlik) =>
         Tablo.Remove(varlik);

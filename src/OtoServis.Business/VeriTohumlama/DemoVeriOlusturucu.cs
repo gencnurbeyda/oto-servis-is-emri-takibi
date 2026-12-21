@@ -107,27 +107,29 @@ public class DemoVeriOlusturucu(Func<IUnitOfWork>? uowFabrikasi = null) : Servis
         await uow.KaydetAsync(); // Id'ler oluşsun diye ana veriler önce kaydedilir.
 
         // ---------------- İş emirleri ----------------
+        // Teslim edilen işler son 6 aya yayılır; böylece gösterge panelindeki aylık ciro grafiğinin
+        // her ayında veri olur ve "bu ay" kartları boş kalmaz.
         var senaryolar = new List<Senaryo>
         {
             new(0, 160, "Fren pedalına basınca sürtme sesi geliyor.", IsEmriDurumu.TeslimEdildi, "hasan",
                 "Ön balatalar bitmiş, diskler aşınmış.", [("FRN-001", 1), ("FRN-002", 1)], [("Ön fren balata ve disk değişimi", 2.5m)]),
-            new(1, 150, "Periyodik bakım zamanı geldi.", IsEmriDurumu.TeslimEdildi, "hasan",
+            new(1, 140, "Periyodik bakım zamanı geldi.", IsEmriDurumu.TeslimEdildi, "hasan",
                 "Periyodik bakım yapıldı.", [("YAG-001", 1), ("FLT-001", 1), ("FLT-002", 1), ("FLT-003", 1)], [("Periyodik bakım işçiliği", 1.5m)]),
-            new(6, 135, "Araç sabah zor çalışıyor, akü ışığı yanıyor.", IsEmriDurumu.TeslimEdildi, "emre",
+            new(6, 120, "Araç sabah zor çalışıyor, akü ışığı yanıyor.", IsEmriDurumu.TeslimEdildi, "emre",
                 "Akü ömrünü tamamlamış.", [("ELK-001", 1)], [("Akü testi ve değişimi", 0.5m)]),
-            new(4, 120, "Motordan tıkırtı sesi geliyor, rölantide titreme var.", IsEmriDurumu.TeslimEdildi, "hasan",
+            new(4, 100, "Motordan tıkırtı sesi geliyor, rölantide titreme var.", IsEmriDurumu.TeslimEdildi, "hasan",
                 "Bujiler aşınmış, triger kayışının değişim zamanı geçmiş.", [("MTR-001", 1), ("MTR-002", 1)], [("Triger seti değişimi", 4m), ("Buji değişimi", 0.5m)]),
-            new(2, 100, "Kasisten geçerken ön taraftan vuruntu sesi geliyor.", IsEmriDurumu.TeslimEdildi, "murat",
+            new(2, 82, "Kasisten geçerken ön taraftan vuruntu sesi geliyor.", IsEmriDurumu.TeslimEdildi, "murat",
                 "Sol ön amortisör patlamış, rotil boşluk yapıyor.", [("SSP-001", 2), ("SSP-002", 1)], [("Ön amortisör değişimi (çift)", 3m), ("Rotil değişimi", 1m)]),
-            new(7, 85, "Klima soğutmuyor, havalandırmadan koku geliyor.", IsEmriDurumu.TeslimEdildi, "emre",
+            new(7, 64, "Klima soğutmuyor, havalandırmadan koku geliyor.", IsEmriDurumu.TeslimEdildi, "emre",
                 "Polen filtresi tıkanmış.", [("FLT-003", 1)], [("Polen filtresi değişimi ve klima bakımı", 1m)]),
-            new(3, 70, "Periyodik bakım.", IsEmriDurumu.TeslimEdildi, "hasan",
+            new(3, 46, "Periyodik bakım.", IsEmriDurumu.TeslimEdildi, "hasan",
                 "Periyodik bakım yapıldı.", [("YAG-001", 1), ("FLT-001", 1), ("FLT-002", 1)], [("Periyodik bakım işçiliği", 1.5m)]),
-            new(8, 55, "Motor arıza lambası yanıyor, çekiş düştü.", IsEmriDurumu.TeslimEdildi, "hasan",
+            new(8, 30, "Motor arıza lambası yanıyor, çekiş düştü.", IsEmriDurumu.TeslimEdildi, "hasan",
                 "Yakıt filtresi tıkanmış, enjektörler kirli.", [("FLT-004", 1)], [("Yakıt filtresi değişimi", 1m), ("Enjektör temizliği", 2m)]),
-            new(5, 40, "Direksiyon sağa çekiyor.", IsEmriDurumu.TeslimEdildi, "murat",
+            new(5, 14, "Direksiyon sağa çekiyor.", IsEmriDurumu.TeslimEdildi, "murat",
                 "Rot ayarı bozuk, sağ rotil yıpranmış.", [("SSP-002", 1)], [("Rotil değişimi", 1m), ("Rot balans ayarı", 1m)]),
-            new(6, 28, "Fren yaparken direksiyon titriyor.", IsEmriDurumu.TeslimEdildi, "hasan",
+            new(6, 5, "Fren yaparken direksiyon titriyor.", IsEmriDurumu.TeslimEdildi, "hasan",
                 "Ön diskler eğrilmiş.", [("FRN-002", 1), ("FRN-001", 1), ("FRN-003", 1)], [("Disk-balata değişimi ve hidrolik yenileme", 3m)]),
             new(9, 20, "Şarj sırasında uyarı mesajı veriyor.", IsEmriDurumu.IptalEdildi, "emre",
                 null, [], [], "Müşteri aracı yetkili servise götürmek istedi."),

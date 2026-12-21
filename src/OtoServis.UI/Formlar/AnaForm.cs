@@ -49,7 +49,7 @@ public partial class AnaForm : RibbonForm
         // (Henüz yazılmamış modüller geçici "HazirlaniyorModulu" ile gösterilir.)
         _modulKayitlari = new()
         {
-            [bciPano] = new(() => new HazirlaniyorModulu("Gösterge Paneli"), TumRoller),
+            [bciPano] = new(() => new PanoModulu(), TumRoller),
             [bciIsEmirleri] = new(() => new HazirlaniyorModulu("İş Emirleri"), TumRoller),
             [bciMusteriler] = new(() => new HazirlaniyorModulu("Müşteriler"), OnBuro),
             [bciAraclar] = new(() => new HazirlaniyorModulu("Araçlar"), OnBuro),

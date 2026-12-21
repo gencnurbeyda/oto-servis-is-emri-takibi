@@ -42,7 +42,11 @@ WizardStyle=modern
 ; için "x64compatible" kullanılır.
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
+; Varsayılan: tüm kullanıcılar için Program Files'a kurulum (yönetici izni ister).
+; "dialog": Sihirbaz başında "yalnızca benim için" seçeneği de sunulur; o zaman yönetici izni gerekmez
+; ve program %LOCALAPPDATA%\Programs altına kurulur.
 PrivilegesRequired=admin
+PrivilegesRequiredOverridesAllowed=dialog
 MinVersion=10.0
 
 [Languages]

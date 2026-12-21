@@ -64,6 +64,20 @@ tests/
 - `DuzenlemeFormuTabani` (soyut) → tüm ekle/düzenle pencereleri; doğrulama entity'de, hata mesajı formda.
 - İş emri kalemleri `IsKalemi` (soyut) → `ParcaKalemi` / `IscilikKalemi`; tutar `ToplamTutar()` ile polimorfik hesaplanır.
 
+## 💿 Kurulum (setup.exe ile)
+
+1. Bilgisayarda **PostgreSQL 15+** kurulu olmalıdır ([indir](https://www.postgresql.org/download/windows/)). Veritabanını elle oluşturmaya gerek yoktur.
+2. `OtoServis_Kurulum_1.0.0.exe` dosyasını çalıştırın → "Tüm kullanıcılar için" (yönetici izni) ya da "Yalnızca benim için" seçin → sihirbazı izleyin. .NET ayrıca kurulmaz (pakete dahildir).
+3. Program ilk açıldığında **Veritabanı Bağlantı Ayarları** penceresi gelir: sunucu, kullanıcı ve şifreyi girip *Bağlantıyı Test Et* → *Kaydet*. Ayarlar `%APPDATA%\OtoServis\appsettings.Local.json` dosyasına yazılır; kurulum paketinde hiçbir şifre bulunmaz.
+4. İlk yönetici hesabını oluşturun ve giriş yapın.
+
+Kurulum dosyasını kaynak koddan üretmek için ([Setup/OtoServis.iss](Setup/OtoServis.iss), Inno Setup 7):
+
+```powershell
+dotnet publish src\OtoServis.UI -c Release -r win-x64 --self-contained -o publish
+& "C:\Program Files\Inno Setup 7\ISCC.exe" Setup\OtoServis.iss   # çıktı: Setup\Output\
+```
+
 ## ▶️ Kurulum ve Çalıştırma (Geliştirici)
 
 **Gereksinimler:** Visual Studio 2026 (.NET masaüstü geliştirme), .NET 10 SDK, PostgreSQL 17, DevExpress WinForms

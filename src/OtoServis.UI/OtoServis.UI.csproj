@@ -7,6 +7,10 @@
     <RootNamespace>OtoServis.UI</RootNamespace>
     <AssemblyName>OtoServis</AssemblyName>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <!-- Programın .exe dosyasının ve pencerelerin simgesi. -->
+    <ApplicationIcon>OtoServis.ico</ApplicationIcon>
+    <!-- Yayında (publish) yalnızca Türkçe dil kaynakları kopyalanır; diğer 12 dil klasörü gereksizdir. -->
+    <SatelliteResourceLanguages>tr</SatelliteResourceLanguages>
   </PropertyGroup>
 
   <ItemGroup>

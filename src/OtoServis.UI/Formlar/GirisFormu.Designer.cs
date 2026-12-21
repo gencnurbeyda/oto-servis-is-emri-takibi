@@ -43,6 +43,7 @@ namespace OtoServis.UI.Formlar
             this.prgBekleme = new DevExpress.XtraEditors.MarqueeProgressBarControl();
             this.lblDurum = new DevExpress.XtraEditors.LabelControl();
             this.lnkTekrar = new DevExpress.XtraEditors.HyperlinkLabelControl();
+            this.lnkAyarlar = new DevExpress.XtraEditors.HyperlinkLabelControl();
             ((System.ComponentModel.ISupportInitialize)(this.pnlMarka)).BeginInit();
             this.pnlMarka.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo.Properties)).BeginInit();
@@ -268,6 +269,15 @@ namespace OtoServis.UI.Formlar
             this.lnkTekrar.Text = "<href>Tekrar dene</href>";
             this.lnkTekrar.Visible = false;
             this.lnkTekrar.HyperlinkClick += new DevExpress.Utils.HyperlinkClickEventHandler(this.lnkTekrar_HyperlinkClick);
+            // 
+            // lnkAyarlar
+            // 
+            this.lnkAyarlar.Location = new System.Drawing.Point(402, 458);
+            this.lnkAyarlar.Name = "lnkAyarlar";
+            this.lnkAyarlar.Size = new System.Drawing.Size(100, 13);
+            this.lnkAyarlar.TabIndex = 14;
+            this.lnkAyarlar.Text = "<href>Bağlantı ayarları...</href>";
+            this.lnkAyarlar.HyperlinkClick += new DevExpress.Utils.HyperlinkClickEventHandler(this.lnkAyarlar_HyperlinkClick);
             //
             // GirisFormu
             //
@@ -275,6 +285,7 @@ namespace OtoServis.UI.Formlar
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(820, 480);
+            this.Controls.Add(this.lnkAyarlar);
             this.Controls.Add(this.lnkTekrar);
             this.Controls.Add(this.lblDurum);
             this.Controls.Add(this.prgBekleme);
@@ -328,5 +339,6 @@ namespace OtoServis.UI.Formlar
         private DevExpress.XtraEditors.MarqueeProgressBarControl prgBekleme;
         private DevExpress.XtraEditors.LabelControl lblDurum;
         private DevExpress.XtraEditors.HyperlinkLabelControl lnkTekrar;
+        private DevExpress.XtraEditors.HyperlinkLabelControl lnkAyarlar;
     }
 }

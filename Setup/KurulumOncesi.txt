@@ -1,0 +1,21 @@
+﻿OTO SERVİS İŞ EMRİ TAKİBİ - KURULUMDAN ÖNCE
+
+Bu program verilerini PostgreSQL veritabanında tutar.
+
+1) PostgreSQL 15 veya üzeri bir sunucu gereklidir (aynı bilgisayarda ya da ağda).
+   İndirme: https://www.postgresql.org/download/windows/
+   Kurulum sırasında "postgres" kullanıcısı için belirlediğiniz şifreyi not alın.
+
+2) Veritabanını elle oluşturmanız GEREKMEZ. Program ilk açılışta
+   "oto_servis" veritabanını ve tüm tabloları kendisi oluşturur.
+
+3) Programı ilk açtığınızda giriş ekranının altındaki
+   "Bağlantı ayarları..." bağlantısına tıklayın; sunucu, kullanıcı adı ve
+   şifreyi girip "Bağlantıyı Test Et" ve ardından "Kaydet" deyin.
+
+4) Sistemde hiç kullanıcı yoksa "İlk Kurulum" ekranı açılır ve
+   ilk yönetici hesabını siz oluşturursunuz (hazır/varsayılan şifre yoktur).
+
+5) Yapay zekâ ile arıza teşhis önerisi isteğe bağlıdır. Kullanmak için
+   %APPDATA%\OtoServis\appsettings.Local.json dosyasındaki
+   "YapayZeka" -> "ApiAnahtari" alanına Anthropic API anahtarınızı yazın.

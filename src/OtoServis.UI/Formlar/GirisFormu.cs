@@ -1,5 +1,6 @@
 using DevExpress.XtraEditors;
 using OtoServis.Business.Kurulum;
+using OtoServis.DataAccess.Ayarlar;
 using OtoServis.Entities.Exceptions;
 using OtoServis.UI.Altyapi;
 
@@ -48,8 +49,20 @@ public partial class GirisFormu : XtraForm
 
     private async Task VeritabaniniHazirlaAsync()
     {
-        MesgulModu(true, "Veritabanına bağlanılıyor...");
         lnkTekrar.Visible = false;
+
+        // Program yeni kurulduysa bağlantı bilgisi yoktur: Bu bir hata değil, ilk adımdır.
+        // Hata kutusu göstermek yerine doğrudan ayar penceresi açılır.
+        if (!UygulamaAyarlari.BaglantiTanimliMi)
+        {
+            MesgulModu(false, "Veritabanı bağlantı ayarları girilmemiş.");
+            lnkTekrar.Visible = true;
+            using var ayarlar = new BaglantiAyarlariFormu();
+            if (ayarlar.ShowDialog(this) != DialogResult.OK)
+                return;
+        }
+
+        MesgulModu(true, "Veritabanına bağlanılıyor...");
         try
         {
             await VeritabaniHazirlayici.HazirlaAsync();
@@ -137,6 +150,17 @@ public partial class GirisFormu : XtraForm
 
     private async void lnkTekrar_HyperlinkClick(object? sender, DevExpress.Utils.HyperlinkClickEventArgs e) =>
         await VeritabaniniHazirlaAsync();
+
+    /// <summary>
+    /// Bağlantı ayarları penceresini açar. Kaydedilirse veritabanı hazırlığı yeni ayarlarla tekrarlanır.
+    /// Özellikle program yeni bir bilgisayara kurulduğunda (ayar dosyası yokken) ilk adım budur.
+    /// </summary>
+    private async void lnkAyarlar_HyperlinkClick(object? sender, DevExpress.Utils.HyperlinkClickEventArgs e)
+    {
+        using var form = new BaglantiAyarlariFormu();
+        if (form.ShowDialog(this) == DialogResult.OK)
+            await VeritabaniniHazirlaAsync();
+    }
 
     private void chkSifreGoster_CheckedChanged(object? sender, EventArgs e) =>
         txtSifre.Properties.UseSystemPasswordChar = !chkSifreGoster.Checked;

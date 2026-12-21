@@ -31,7 +31,7 @@ public abstract class KayitListesiModulu<T> : ModulTabani where T : BaseEntity
         // ---------- Araç çubuğu (üstte düğmeler) ----------
         _aracCubugu = new PanelControl { Dock = DockStyle.Top, Height = 46, BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder };
         _btnYeni = Dugme("Yeni", Ikonlar.Ekle, 8);
-        _btnDuzenle = Dugme("Düzenle", Ikonlar.Duzenle, 116);
+        _btnDuzenle = Dugme(DuzenleMetni, Ikonlar.Duzenle, 116);
         _btnSil = Dugme("Sil", Ikonlar.Sil, 224);
         _lblSayi = new LabelControl { Location = new Point(340, 15) };
         _lblSayi.Appearance.ForeColor = DevExpress.LookAndFeel.DXSkinColors.ForeColors.DisabledText;
@@ -72,6 +72,13 @@ public abstract class KayitListesiModulu<T> : ModulTabani where T : BaseEntity
     /// <summary>Giriş yapan kullanıcı bu ekranda ekleme/düzenleme yapabilir mi? (Varsayılan: evet)</summary>
     protected virtual bool DegisiklikYapabilir => true;
 
+    /// <summary>Seçili kaydı açma/düzenleme yetkisi (varsayılan: değişiklik yetkisiyle aynı).
+    /// Örn. usta iş emri AÇAMAZ ama var olanı açıp kalem ekleyebilir.</summary>
+    protected virtual bool AcabilirMi => DegisiklikYapabilir;
+
+    /// <summary>"Düzenle" düğmesinin yazısı (iş emirlerinde "Detay").</summary>
+    protected virtual string DuzenleMetni => "Düzenle";
+
     /// <summary>Silme yetkisi (varsayılan: değişiklik yetkisiyle aynı).</summary>
     protected virtual bool SilebilirMi => DegisiklikYapabilir;
 
@@ -107,7 +114,7 @@ public abstract class KayitListesiModulu<T> : ModulTabani where T : BaseEntity
 
     private async Task SeciliyiDuzenleAsync()
     {
-        if (SeciliKayit is not { } kayit || !DegisiklikYapabilir) return;
+        if (SeciliKayit is not { } kayit || !AcabilirMi) return;
         if (DuzenlemeFormunuAc(kayit))
             await YenileAsync();
     }
@@ -126,7 +133,7 @@ public abstract class KayitListesiModulu<T> : ModulTabani where T : BaseEntity
     {
         var secili = SeciliKayit is not null;
         _btnYeni.Visible = DegisiklikYapabilir;
-        _btnDuzenle.Visible = DegisiklikYapabilir;
+        _btnDuzenle.Visible = AcabilirMi;
         _btnSil.Visible = SilebilirMi;
         _btnDuzenle.Enabled = secili;
         _btnSil.Enabled = secili;

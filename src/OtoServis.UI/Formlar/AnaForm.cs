@@ -50,7 +50,7 @@ public partial class AnaForm : RibbonForm
         _modulKayitlari = new()
         {
             [bciPano] = new(() => new PanoModulu(), TumRoller),
-            [bciIsEmirleri] = new(() => new HazirlaniyorModulu("İş Emirleri"), TumRoller),
+            [bciIsEmirleri] = new(() => new IsEmriModulu(), TumRoller),
             [bciMusteriler] = new(() => new MusteriModulu(), OnBuro),
             [bciAraclar] = new(() => new AracModulu(), OnBuro),
             [bciParcalar] = new(() => new ParcaModulu(), TumRoller),

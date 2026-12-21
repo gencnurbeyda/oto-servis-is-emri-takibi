@@ -52,10 +52,17 @@ public abstract class DuzenlemeFormuTabani : XtraForm
     }
 
     /// <summary>Forma etiketli bir alan ekler. Zorunlu alanların etiketine * konur.</summary>
-    protected TKontrol Alan<TKontrol>(string etiket, TKontrol kontrol, bool zorunlu = false) where TKontrol : Control
+    /// <param name="yukseklik">Çok satırlı kutular (MemoEdit) için sabit yükseklik; boşsa varsayılan.</param>
+    protected TKontrol Alan<TKontrol>(string etiket, TKontrol kontrol, bool zorunlu = false, int? yukseklik = null) where TKontrol : Control
     {
         var oge = _yerlesim.Root.AddItem(zorunlu ? $"{etiket} *" : etiket, kontrol);
         oge.TextLocation = DevExpress.Utils.Locations.Left;
+        if (yukseklik is { } y)
+        {
+            oge.SizeConstraintsType = SizeConstraintsType.Custom;
+            oge.MinSize = new Size(100, y);
+            oge.MaxSize = new Size(0, y); // 0 = genişlik sınırsız
+        }
         return kontrol;
     }
 
@@ -106,6 +113,12 @@ public abstract class DuzenlemeFormuTabani : XtraForm
     protected static TextEdit Metin(int azamiUzunluk, string? ipucu = null) => new()
     {
         Properties = { MaxLength = azamiUzunluk, NullValuePrompt = ipucu ?? string.Empty }
+    };
+
+    /// <summary>Çok satırlı metin kutusu (şikayet, adres, not...).</summary>
+    protected static MemoEdit CokSatirliMetin(int azamiUzunluk) => new()
+    {
+        Properties = { MaxLength = azamiUzunluk, ScrollBars = ScrollBars.Vertical }
     };
 
     protected static SpinEdit Sayi(decimal min, decimal max, bool ondalik = false) => new()

@@ -15,15 +15,18 @@ teslim edilene kadar geçen tüm süreç **iş emri** üzerinden takip edilir:
 
 `Kabul → Arıza Tespiti → Parça Bekleniyor → Onarımda → Hazır → Teslim Edildi`
 
-### Temel Özellikler (planlanan)
-- 🔐 Rol tabanlı kullanıcı girişi (Yönetici, Servis Danışmanı, Usta)
-- 👤 Müşteri ve 🚗 araç yönetimi
-- 🧾 İş emri oluşturma, durum takibi ve durum geçmişi
-- 🔩 Yedek parça / stok yönetimi, kritik stok uyarısı
-- 👨‍🔧 İşçilik ve usta takibi
-- 📊 Gösterge paneli (grafikler)
-- 📄 İş emri formu / fatura PDF çıktısı
-- 🤖 **Yapay zeka destekli arıza teşhis asistanı** (müşteri şikayetinden olası arıza ve işlem önerisi)
+### Özellikler
+| Ekran | Neler yapılabiliyor |
+|---|---|
+| 🔐 **Giriş / İlk Kurulum** | Rol tabanlı giriş (Yönetici, Servis Danışmanı, Usta); ilk çalıştırmada yönetici hesabı ve isteğe bağlı demo veri; 5 hatalı denemede 30 sn bekleme |
+| 📊 **Gösterge Paneli** | Açık iş, bugün açılan, teslime hazır, bu ay teslim, bu ay ciro, kritik stok kartları; durum dağılımı ve aylık ciro (parça/işçilik) grafikleri; usta performansı |
+| 🧾 **İş Emirleri** | Durum/tarih filtresi, gecikme uyarısı; yeni iş emri; detay penceresi: yalnızca geçerli durum geçişleri, parça/işçilik kalemleri, iskonto/KDV, tutar özeti, durum geçmişi |
+| 🤖 **Yapay Zekâ Önerisi** | Şikayet + araç bilgisi + servis geçmişinden Claude ile ön teşhis: olası nedenler, kontroller, muhtemel parçalar, güvenlik uyarısı |
+| 📄 **PDF / Yazdırma** | İş emri formu veya servis faturası (XtraReports): önizleme, yazdırma, PDF kaydetme |
+| 👤 **Müşteriler** · 🚗 **Araçlar** | Ekle / düzenle / sil, arama; bireysel/kurumsal müşteri; araç sahibi seçimi |
+| 🔩 **Parça ve Stok** | Kritik stok işareti, stok girişi, kategori yönetimi, canlı kâr oranı |
+| 👨‍🔧 **Personel** (yönetici) | Ekle / düzenle, şifre sıfırlama, aktif/pasif (silme yok) |
+| 🎨 **Görünüm** | DevExpress Ribbon arayüzü, tema ve renk paleti seçimi (kalıcı) |
 
 ## 🛠️ Kullanılan Teknolojiler
 - C# / .NET 10, Windows Forms
@@ -42,7 +45,7 @@ src/
  ├─ OtoServis.Entities     → Varlık sınıfları (veri modeli, OOP yapısı)
  ├─ OtoServis.DataAccess   → EF Core, DbContext, Repository'ler, Unit of Work
  ├─ OtoServis.Business     → İş kuralları, servisler, giriş/yetki, gösterge paneli, demo veri
- └─ OtoServis.UI           → DevExpress WinForms arayüzü           (yakında)
+ └─ OtoServis.UI           → DevExpress WinForms arayüzü, raporlar (XtraReports)
 tests/
  └─ OtoServis.Tests        → xUnit birim + entegrasyon testleri
 ```
@@ -53,6 +56,13 @@ tests/
 - İş emrine parça eklenince stok düşer; kalem silinince veya iş iptal edilince stok geri eklenir.
 - Bir aracın aynı anda yalnızca bir açık iş emri olabilir; usta atanmadan onarıma geçilemez.
 - Teslim edilmiş / iptal edilmiş iş emri değiştirilemez.
+- Parçanın o anki satış fiyatı kaleme kopyalanır; sonradan fiyat değişse de eski iş emirleri bozulmaz.
+
+**Arayüzde öne çıkan OOP yapıları:**
+- `ModulTabani` (soyut) → her ekran `YenileAsync`'i kendine göre uygular (çok biçimlilik).
+- `KayitListesiModulu<T> where T : BaseEntity` → Müşteri, Araç, Parça, Personel, İş Emri listeleri tek generic iskeletten türer (Template Method).
+- `DuzenlemeFormuTabani` (soyut) → tüm ekle/düzenle pencereleri; doğrulama entity'de, hata mesajı formda.
+- İş emri kalemleri `IsKalemi` (soyut) → `ParcaKalemi` / `IscilikKalemi`; tutar `ToplamTutar()` ile polimorfik hesaplanır.
 
 ## ▶️ Kurulum ve Çalıştırma (Geliştirici)
 
@@ -61,22 +71,31 @@ tests/
 1. Repoyu klonlayın.
 2. Kök klasördeki `appsettings.example.json` dosyasını **`appsettings.Local.json`** adıyla kopyalayın ve
    PostgreSQL bağlantı bilgilerinizi girin. _(Bu dosya `.gitignore` ile korunur, repoya yüklenmez.)_
-3. Veritabanı tablolarını oluşturun:
-   ```bash
-   dotnet tool restore
-   dotnet ef database update -p src/OtoServis.DataAccess -s src/OtoServis.DataAccess
-   ```
-4. `OtoServis.slnx` dosyasını Visual Studio ile açıp çalıştırın.
+3. `OtoServis.slnx` dosyasını Visual Studio ile açıp `OtoServis.UI` projesini çalıştırın.
+   Veritabanı ve tablolar ilk açılışta **otomatik** oluşturulur (EF Core migration).
+4. İlk açılışta yönetici hesabınızı oluşturun; isterseniz "demo veri yükle" seçeneğiyle örnek
+   müşteri, araç, parça ve iş emirleri eklenir.
+
+### 🤖 Yapay zekâ özelliğini açmak
+`appsettings.Local.json` içindeki `"YapayZeka"` → `"ApiAnahtari"` alanına kendi Anthropic API anahtarınızı yazın
+(veya `ANTHROPIC_API_KEY` ortam değişkenini tanımlayın). Anahtar yoksa uygulama normal çalışır; yalnızca
+"Yapay Zekâ Önerisi" düğmesi kapalı kalır. **API anahtarı asla repoya eklenmez.**
 
 ### 🧪 Testler
 
 ```bash
 dotnet test
 ```
-Entegrasyon testleri, gerçek veriye dokunmamak için ayrı bir `oto_servis_test` veritabanı oluşturur ve
-test bitince siler.
+30 test (birim + entegrasyon). Entegrasyon testleri, gerçek veriye dokunmamak için ayrı bir
+`oto_servis_test` veritabanı oluşturur ve test bitince siler. Yapay zekâ servisi, gerçek API'ye gitmeyen
+sahte bir alt sınıfla test edilir.
 
 ## 🗄️ Veritabanı
 
 8 tablo: `Musteriler`, `Araclar`, `Personeller`, `ParcaKategorileri`, `Parcalar`, `IsEmirleri`,
 `IsKalemleri` (TPH: parça + işçilik kalemleri), `IsEmriDurumGecmisleri`.
+
+## 🤖 Yapay Zekâ Kullanımı Beyanı
+- **Ürün içinde:** Arıza teşhis önerisi Anthropic Claude API (resmî C# SDK, yapılandırılmış JSON çıktı) ile üretilir; öneri bilgi amaçlıdır, kararı usta verir.
+- **Geliştirme sürecinde:** Kodlama sırasında Claude Code yapay zekâ asistanından destek alınmıştır; üretilen kod incelenmiş, test edilmiş ve her adım geliştirici tarafından açıklanabilir şekilde belgelenmiştir.
+

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>OtoServis.UI</RootNamespace>
+    <AssemblyName>OtoServis</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- DevExpress.Win.Design: Visual Studio tasarımcısında DevExpress bileşenlerini kullanabilmek için. -->
+    <PackageReference Include="DevExpress.Win.Design" Version="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Charts" Version="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Reporting" Version="26.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OtoServis.Business\OtoServis.Business.csproj" />
+  </ItemGroup>
+
+</Project>

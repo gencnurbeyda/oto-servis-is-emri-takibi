@@ -17,6 +17,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <!-- WinForms projelerinde System.IO otomatik gelmez; dosya işlemleri (Path, File) için ekliyoruz. -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\OtoServis.Business\OtoServis.Business.csproj" />
   </ItemGroup>
 

@@ -11,6 +11,7 @@ using OtoServis.Entities.Abstract;
 using OtoServis.Entities.Concrete;
 using OtoServis.Entities.Enums;
 using OtoServis.UI.Altyapi;
+using OtoServis.UI.Raporlar;
 
 namespace OtoServis.UI.Formlar;
 
@@ -40,6 +41,8 @@ public sealed class IsEmriDetayFormu : XtraForm
     private readonly LabelControl _lblBaslik = new() { Location = new Point(16, 10) };
     private readonly LabelControl _lblAltBaslik = new() { Location = new Point(16, 42) };
     private readonly LabelControl _lblDurum = new();
+    private readonly SimpleButton _btnOnizle = new() { Text = "Önizle / Yazdır", Size = new Size(140, 34) };
+    private readonly SimpleButton _btnPdf = new() { Text = "PDF Kaydet", Size = new Size(120, 34) };
 
     // ---- Durum düğmeleri ----
     private readonly PanelControl _pnlDurum = new() { Dock = DockStyle.Top, Height = 46, BorderStyle = BorderStyles.NoBorder };
@@ -97,8 +100,19 @@ public sealed class IsEmriDetayFormu : XtraForm
         _lblDurum.Appearance.Font = new Font("Segoe UI Semibold", 11f);
         _lblDurum.Appearance.ForeColor = Color.White;
         _lblDurum.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-        _pnlBaslik.Controls.AddRange([_lblBaslik, _lblAltBaslik, _lblDurum]);
-        _pnlBaslik.Resize += (_, _) => _lblDurum.Location = new Point(_pnlBaslik.Width - _lblDurum.Width - 16, 20);
+        _btnOnizle.ImageOptions.SvgImage = Ikonlar.Getir(Ikonlar.Yazdir);
+        _btnOnizle.ImageOptions.SvgImageSize = new Size(16, 16);
+        _btnOnizle.Click += (_, _) => RaporuOnizle();
+        _btnPdf.ImageOptions.SvgImage = Ikonlar.Getir(Ikonlar.Pdf);
+        _btnPdf.ImageOptions.SvgImageSize = new Size(16, 16);
+        _btnPdf.Click += (_, _) => PdfKaydet();
+        _pnlBaslik.Controls.AddRange([_lblBaslik, _lblAltBaslik, _lblDurum, _btnOnizle, _btnPdf]);
+        _pnlBaslik.Resize += (_, _) =>
+        {
+            _lblDurum.Location = new Point(_pnlBaslik.Width - _lblDurum.Width - 16, 20);
+            _btnPdf.Location = new Point(_lblDurum.Left - _btnPdf.Width - 24, 20);
+            _btnOnizle.Location = new Point(_btnPdf.Left - _btnOnizle.Width - 8, 20);
+        };
 
         // ---------- Durum düğmeleri ----------
         _pnlDurum.Controls.Add(_akisDurum);
@@ -500,6 +514,47 @@ public sealed class IsEmriDetayFormu : XtraForm
         if (!Mesaj.Onay($"\"{kalem.Aciklama}\" kalemi silinsin mi?{ek}", "Kalem Sil")) return;
 
         await IslemYapAsync(() => Servisler.IsEmri.KalemSilAsync(_isEmriId, kalem.Id));
+    }
+
+    // =====================================================================
+    //  Rapor (XtraReports): önizleme / yazdırma ve PDF
+    // =====================================================================
+
+    /// <summary>DevExpress'in hazır önizleme penceresi: yazdırma, yakınlaştırma, PDF/Excel dışa aktarma içerir.</summary>
+    private void RaporuOnizle()
+    {
+        if (_isEmri is null) return;
+        try
+        {
+            using var rapor = new IsEmriRaporu(_isEmri, _ustalar);
+            using var arac = new DevExpress.XtraReports.UI.ReportPrintTool(rapor);
+            // Pencere gösterildiği anda tam ekran yapılır (öncesinde verilen boyut önizleme tarafından eziliyor).
+            arac.PreviewRibbonForm.Shown += (_, _) => arac.PreviewRibbonForm.WindowState = FormWindowState.Maximized;
+            arac.ShowRibbonPreviewDialog();
+        }
+        catch (Exception ex) { Mesaj.Hata(ex); }
+    }
+
+    private void PdfKaydet()
+    {
+        if (_isEmri is null) return;
+        using var pencere = new SaveFileDialog
+        {
+            Title = "PDF olarak kaydet",
+            Filter = "PDF belgesi (*.pdf)|*.pdf",
+            FileName = $"{_isEmri.IsEmriNo}_{_isEmri.Arac.Plaka}.pdf",
+            InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments)
+        };
+        if (pencere.ShowDialog(this) != DialogResult.OK) return;
+
+        try
+        {
+            using var rapor = new IsEmriRaporu(_isEmri, _ustalar);
+            rapor.ExportToPdf(pencere.FileName);
+            if (Mesaj.Onay($"PDF kaydedildi:\n{pencere.FileName}\n\nŞimdi açılsın mı?", "PDF"))
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(pencere.FileName) { UseShellExecute = true });
+        }
+        catch (Exception ex) { Mesaj.Hata(ex); }
     }
 
     /// <summary>

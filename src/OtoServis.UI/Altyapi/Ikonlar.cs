@@ -35,6 +35,7 @@ public static class Ikonlar
     public const string Gecmis = "icon builder/actions_list";
     public const string StokGiris = "icon builder/shopping_delivery";
     public const string Kategori = "icon builder/actions_list";
+    public const string Pdf = "export/exporttopdf";
 
     private static readonly Dictionary<string, SvgImage?> Onbellek = new();
 

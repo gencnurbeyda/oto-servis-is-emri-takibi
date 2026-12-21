@@ -54,6 +54,12 @@ public sealed class IsEmriDetayFormu : XtraForm
     // ---- Durum geçmişi ----
     private readonly GridView _gvGecmis;
 
+    // ---- Yapay zekâ önerisi ----
+    private readonly MemoEdit _memYapayZeka = new() { Dock = DockStyle.Fill };
+    private readonly SimpleButton _btnYapayZeka = new() { Text = "Yapay Zekâdan Teşhis Önerisi Al", Size = new Size(250, 30), Location = new Point(6, 7) };
+    private readonly SimpleButton _btnOneriyiAktar = new() { Text = "Özeti Arıza Tespitine Ekle", Size = new Size(200, 30), Location = new Point(264, 7) };
+    private readonly LabelControl _lblYapayZekaDurum = new() { Location = new Point(476, 15) };
+
     // ---- İş bilgileri (sağ panel) ----
     private readonly LookUpEdit _lkpUsta = new();
     private readonly MemoEdit _memSikayet = new();
@@ -124,7 +130,25 @@ public sealed class IsEmriDetayFormu : XtraForm
         var sayfaGecmis = new XtraTabPage { Text = "Durum Geçmişi" };
         sayfaGecmis.Controls.Add(gcGecmis);
 
-        sekmeler.TabPages.AddRange([sayfaKalemler, sayfaGecmis]);
+        // ---------- Yapay zekâ sekmesi ----------
+        var sayfaYapayZeka = new XtraTabPage { Text = "✦ Yapay Zekâ Önerisi" };
+        var yzCubugu = new PanelControl { Dock = DockStyle.Top, Height = 44, BorderStyle = BorderStyles.NoBorder };
+        _btnYapayZeka.ImageOptions.SvgImage = Ikonlar.Getir(Ikonlar.YapayZeka);
+        _btnYapayZeka.ImageOptions.SvgImageSize = new Size(16, 16);
+        _btnYapayZeka.Click += async (_, _) => await YapayZekaOnerisiAlAsync();
+        _btnOneriyiAktar.Click += (_, _) => OneriyiArizaTespitineAktar();
+        _lblYapayZekaDurum.Appearance.ForeColor = DevExpress.LookAndFeel.DXSkinColors.ForeColors.DisabledText;
+        yzCubugu.Controls.AddRange([_btnYapayZeka, _btnOneriyiAktar, _lblYapayZekaDurum]);
+        _memYapayZeka.Properties.ReadOnly = true;
+        _memYapayZeka.Properties.ScrollBars = ScrollBars.Vertical;
+        _memYapayZeka.Properties.Appearance.Font = new Font("Segoe UI", 10f);
+        _memYapayZeka.Properties.NullValuePrompt =
+            "Henüz öneri alınmadı.\r\n\r\nYapay zekâ; müşterinin şikayetine, araç bilgilerine ve aracın servis geçmişine bakarak " +
+            "olası nedenleri, ustanın yapacağı kontrolleri ve muhtemel parçaları önerir. Öneri iş emrine kaydedilir; kararı usta verir.";
+        sayfaYapayZeka.Controls.Add(_memYapayZeka);
+        sayfaYapayZeka.Controls.Add(yzCubugu);
+
+        sekmeler.TabPages.AddRange([sayfaKalemler, sayfaGecmis, sayfaYapayZeka]);
 
         // ---------- Sağ panel: iş bilgileri + tutar özeti ----------
         var sagPanel = new PanelControl { Dock = DockStyle.Right, Width = 400, BorderStyle = BorderStyles.NoBorder };
@@ -336,6 +360,7 @@ public sealed class IsEmriDetayFormu : XtraForm
         _dtTahmini.EditValue = i.TahminiTeslimTarihi;
         _spnIskonto.Value = i.IskontoOrani;
         _spnKdv.Value = i.KdvOrani;
+        _memYapayZeka.Text = i.YapayZekaOnerisi;
 
         // Tutarlar — hepsi IsEmri sınıfının hesaplanan özelliklerinden gelir.
         _lblParca.Text = i.ParcaToplami.ToString("c2");
@@ -359,6 +384,17 @@ public sealed class IsEmriDetayFormu : XtraForm
         _btnBilgiKaydet.Enabled = acik;
         _lkpUsta.ReadOnly = _memSikayet.ReadOnly = _memAriza.ReadOnly = _dtTahmini.ReadOnly = !acik;
         _spnIskonto.ReadOnly = _spnKdv.ReadOnly = !acik || !onBuro;
+
+        var yz = Servisler.YapayZeka;
+        _btnYapayZeka.Enabled = acik && yz.HazirMi;
+        _btnYapayZeka.Text = string.IsNullOrWhiteSpace(i.YapayZekaOnerisi) ? "Yapay Zekâdan Teşhis Önerisi Al" : "Öneriyi Yenile";
+        _btnOneriyiAktar.Enabled = acik && !string.IsNullOrWhiteSpace(i.YapayZekaOnerisi);
+        _lblYapayZekaDurum.Text = yz.HazirMi
+            ? $"Model: {yz.Model}"
+            : "⚠ API anahtarı tanımlı değil";
+        _lblYapayZekaDurum.ToolTip = yz.HazirMi
+            ? null
+            : "appsettings.Local.json dosyasında \"YapayZeka\" → \"ApiAnahtari\" alanına Anthropic API anahtarını yazın.";
     }
 
     /// <summary>
@@ -464,6 +500,47 @@ public sealed class IsEmriDetayFormu : XtraForm
         if (!Mesaj.Onay($"\"{kalem.Aciklama}\" kalemi silinsin mi?{ek}", "Kalem Sil")) return;
 
         await IslemYapAsync(() => Servisler.IsEmri.KalemSilAsync(_isEmriId, kalem.Id));
+    }
+
+    /// <summary>
+    /// Claude'dan teşhis önerisi ister. Cevap birkaç saniye ile yarım dakika sürebilir;
+    /// bu sırada pencere donmasın diye "async/await" kullanılır ve bir bekleme göstergesi açılır.
+    /// </summary>
+    private async Task YapayZekaOnerisiAlAsync()
+    {
+        _btnYapayZeka.Enabled = false;
+        _lblYapayZekaDurum.Text = "Yapay zekâ şikayeti inceliyor, lütfen bekleyin...";
+        var bekleme = DevExpress.XtraSplashScreen.SplashScreenManager.ShowOverlayForm(_memYapayZeka);
+        try
+        {
+            var teshis = await Servisler.YapayZeka.TeshisOnerAsync(_isEmriId);
+            if (!string.IsNullOrWhiteSpace(teshis.GuvenlikUyarisi))
+                Mesaj.Uyari(teshis.GuvenlikUyarisi, "Yapay Zekâ — Güvenlik Uyarısı");
+        }
+        catch (Exception ex)
+        {
+            Mesaj.Hata(ex);
+        }
+        finally
+        {
+            DevExpress.XtraSplashScreen.SplashScreenManager.CloseOverlayForm(bekleme);
+        }
+        await YukleAsync();
+    }
+
+    /// <summary>Önerinin "ÖZET" satırını arıza tespiti kutusuna ekler (kaydetmek kullanıcıya kalır).</summary>
+    private void OneriyiArizaTespitineAktar()
+    {
+        var ozet = (_memYapayZeka.Text ?? string.Empty)
+            .Split('\n')
+            .FirstOrDefault(s => s.StartsWith("ÖZET:"))?["ÖZET:".Length..].Trim();
+        if (string.IsNullOrWhiteSpace(ozet)) return;
+
+        _memAriza.Text = string.IsNullOrWhiteSpace(_memAriza.Text)
+            ? $"[YZ önerisi] {ozet}"
+            : $"{_memAriza.Text.TrimEnd()}\r\n[YZ önerisi] {ozet}";
+        _memAriza.Focus();
+        Mesaj.Bilgi("Özet arıza tespiti kutusuna eklendi. Kalıcı olması için \"Bilgileri Kaydet\" düğmesine basın.");
     }
 
     private async Task BilgileriKaydetAsync()

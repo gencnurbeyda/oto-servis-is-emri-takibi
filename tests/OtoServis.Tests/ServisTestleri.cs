@@ -238,4 +238,71 @@ public class ServisTestleri : IClassFixture<VeritabaniFixture>
         await _kimlik.GirisYapAsync("zeynep", Sifre);
         Assert.Equal(PersonelRolu.ServisDanismani, Oturum.Kullanici.Rol);
     }
+
+    // ===================== Yapay zekâ =====================
+
+    /// <summary>
+    /// Gerçek Claude API'sine gitmeyen sahte servis: ModeliCagirAsync metodunu ezer (override)
+    /// ve hazır bir JSON döndürür. Böylece internet ve API anahtarı olmadan akış test edilir.
+    /// </summary>
+    private sealed class SahteYapayZekaServisi(Func<OtoServis.DataAccess.IUnitOfWork> f, string cevap) : YapayZekaServisi(f)
+    {
+        public string? GonderilenIstem { get; private set; }
+        public override bool HazirMi => true;
+
+        protected override Task<string> ModeliCagirAsync(string sistem, string kullanici, CancellationToken iptal)
+        {
+            GonderilenIstem = kullanici;
+            return Task.FromResult(cevap);
+        }
+    }
+
+    private const string OrnekCevap = """
+        {"ozet":"Ön fren balatalarında aşınma olası","aciliyet":"Yüksek",
+         "guvenlikUyarisi":"Fren performansı düşmüş olabilir; araç kontrol edilmeden kullanılmamalı.",
+         "olasiNedenler":[{"neden":"Balata aşınması","olasilik":"Yüksek","aciklama":"Sesli frenleme tipik belirtidir."}],
+         "onerilenKontroller":["Balata kalınlığını ölç","Disk yüzeyini kontrol et"],
+         "muhtemelParcalar":["Ön fren balatası"],"tahminiIscilikSaati":1.5}
+        """;
+
+    [Fact]
+    public async Task Yapay_zeka_onerisi_istemi_hazirlar_ve_is_emrine_kaydeder()
+    {
+        var (arac, _, _) = await TemelVeriAsync();
+        var ie = await _isEmri.OlusturAsync(arac.Id, "Frenden ses geliyor", 50_500);
+
+        var ai = new SahteYapayZekaServisi(_db.UowFabrikasi, OrnekCevap);
+        var teshis = await ai.TeshisOnerAsync(ie.Id);
+
+        // İstem; aracı, şikayeti ve kilometreyi içermeli.
+        Assert.Contains("Fiat Egea", ai.GonderilenIstem);
+        Assert.Contains("Frenden ses geliyor", ai.GonderilenIstem);
+        Assert.Contains("50.500", ai.GonderilenIstem);
+
+        // Cevap nesneye çevrildi.
+        Assert.Equal("Yüksek", teshis.Aciliyet);
+        Assert.Single(teshis.OlasiNedenler);
+        Assert.Equal(2, teshis.OnerilenKontroller.Count);
+
+        // Öneri iş emrine kaydedildi.
+        var kayit = await _isEmri.DetayGetirAsync(ie.Id);
+        Assert.Contains("Balata aşınması", kayit!.YapayZekaOnerisi);
+        Assert.Contains("GÜVENLİK", kayit.YapayZekaOnerisi);
+    }
+
+    [Fact]
+    public async Task Yapay_zeka_bozuk_cevapta_anlasilir_hata_verir()
+    {
+        var (arac, _, _) = await TemelVeriAsync();
+        var ie = await _isEmri.OlusturAsync(arac.Id, "Motor tekliyor", 50_500);
+
+        var ai = new SahteYapayZekaServisi(_db.UowFabrikasi, "bu JSON değil");
+        var hata = await Assert.ThrowsAsync<IsKuraliException>(() => ai.TeshisOnerAsync(ie.Id));
+        Assert.Contains("beklenmeyen", hata.Message);
+
+        // Hatalı cevap iş emrine kaydedilmemeli.
+        var kayit = await _isEmri.DetayGetirAsync(ie.Id);
+        Assert.Null(kayit!.YapayZekaOnerisi);
+    }
 }
+

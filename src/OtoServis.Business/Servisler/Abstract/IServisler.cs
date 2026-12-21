@@ -85,3 +85,16 @@ public interface IRaporServisi
 {
     Task<PanoOzeti> PanoOzetiGetirAsync();
 }
+
+/// <summary>Yapay zekâ ile arıza teşhis önerisi (Claude API).</summary>
+public interface IYapayZekaServisi
+{
+    /// <summary>API anahtarı tanımlı mı? (Değilse arayüz düğmeyi açıklamayla devre dışı bırakır.)</summary>
+    bool HazirMi { get; }
+
+    /// <summary>Kullanılan model adı (öneri metninde ve raporda gösterilir).</summary>
+    string Model { get; }
+
+    /// <summary>İş emri için teşhis önerisi alır ve iş emrine kaydeder.</summary>
+    Task<ArizaTeshisi> TeshisOnerAsync(int isEmriId, CancellationToken iptal = default);
+}

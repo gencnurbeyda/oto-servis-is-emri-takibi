@@ -6,6 +6,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Anthropic'in resmi C# SDK'sı: Claude yapay zekâ modeline erişim (arıza teşhis önerisi). -->
+    <PackageReference Include="Anthropic" Version="13.23.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\OtoServis.DataAccess\OtoServis.DataAccess.csproj" />
   </ItemGroup>
 

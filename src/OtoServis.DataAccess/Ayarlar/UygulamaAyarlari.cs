@@ -28,7 +28,7 @@ public static class UygulamaAyarlari
     public static string? YapayZekaApiAnahtari =>
         Environment.GetEnvironmentVariable("OTOSERVIS_AI_KEY") ?? Oku("YapayZeka", "ApiAnahtari");
 
-    public static string YapayZekaModeli => Oku("YapayZeka", "Model") ?? "claude-sonnet-5-5";
+    public static string YapayZekaModeli => Oku("YapayZeka", "Model") ?? "claude-opus-5-5";
 
     /// <summary>Bulunan ayar dosyasının tam yolu (hata ayıklama için).</summary>
     public static string? AyarDosyasiYolu { get; private set; }

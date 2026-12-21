@@ -21,4 +21,5 @@ public static class Servisler
     public static IParcaServisi Parca { get; } = new ParcaServisi();
     public static IIsEmriServisi IsEmri { get; } = new IsEmriServisi();
     public static IRaporServisi Rapor { get; } = new RaporServisi();
+    public static IYapayZekaServisi YapayZeka { get; } = new YapayZekaServisi();
 }

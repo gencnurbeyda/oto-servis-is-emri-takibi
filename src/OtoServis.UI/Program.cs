@@ -31,6 +31,8 @@ internal static class Program
         WindowsFormsSettings.EnableFormSkins();
         WindowsFormsSettings.AllowDefaultSvgImages = DevExpress.Utils.DefaultBoolean.True;
         TemaAyari.Yukle();
+        // Izgara düğmeleri ("Find" → "Bul" vb.) Türkçe olsun.
+        DevExpress.XtraGrid.Localization.GridLocalizer.Active = new TurkceIzgaraMetinleri();
 
         // 4) Hiçbir yerde yakalanmamış hatalar için son güvenlik ağı: Program çökmek yerine mesaj gösterir.
         Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);

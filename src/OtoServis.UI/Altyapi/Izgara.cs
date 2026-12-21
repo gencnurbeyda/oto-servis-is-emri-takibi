@@ -2,6 +2,7 @@ using DevExpress.Utils;
 using DevExpress.XtraGrid;
 using DevExpress.XtraGrid.Columns;
 using DevExpress.XtraGrid.Views.Grid;
+using OtoServis.Business.Yardimcilar;
 
 namespace OtoServis.UI.Altyapi;
 
@@ -30,9 +31,27 @@ public static class Izgara
         gorunum.OptionsFind.FindNullPrompt = "Aramak için yazın...";
         gorunum.OptionsView.ShowAutoFilterRow = false;
         gorunum.ViewCaption = string.Empty;
+        gorunum.OptionsDetail.EnableMasterViewMode = false; // İlişkili listeleri (Araclar...) alt tablo olarak açma.
+        gorunum.CustomColumnDisplayText += GorunenMetniDuzenle;
 
         return (kontrol, gorunum);
     }
+
+    /// <summary>
+    /// Hücrede gösterilen METNİ değiştirir (asıl değer değişmez):
+    ///  - Enum değerleri: "ServisDanismani" yerine [Display] adı "Servis Danışmanı".
+    ///  - Telefon sütunları: "05321112233" yerine "0532 111 22 33".
+    /// </summary>
+    private static void GorunenMetniDuzenle(object? sender, DevExpress.XtraGrid.Views.Base.CustomColumnDisplayTextEventArgs e)
+    {
+        if (e.Value is Enum deger)
+            e.DisplayText = deger.GorunenAd();
+        else if (e.Column.FieldName.EndsWith("Telefon") && e.Value is string { Length: 11 } tel)
+            e.DisplayText = TelefonBicimle(tel);
+    }
+
+    public static string TelefonBicimle(string tel) =>
+        tel.Length == 11 ? $"{tel[..4]} {tel[4..7]} {tel[7..9]} {tel[9..]}" : tel;
 
     /// <summary>
     /// Izgaraya bir sütun ekler.

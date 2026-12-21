@@ -31,6 +31,10 @@ public static class Ikonlar
     public const string Yazdir = "icon builder/actions_print";
     public const string YapayZeka = "icon builder/business_idea";
     public const string Kilit = "icon builder/security_lock";
+    public const string Kaydet = "outlook inspired/save";
+    public const string Gecmis = "icon builder/actions_list";
+    public const string StokGiris = "icon builder/shopping_delivery";
+    public const string Kategori = "icon builder/actions_list";
 
     private static readonly Dictionary<string, SvgImage?> Onbellek = new();
 

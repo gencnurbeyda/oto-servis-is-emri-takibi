@@ -51,10 +51,10 @@ public partial class AnaForm : RibbonForm
         {
             [bciPano] = new(() => new PanoModulu(), TumRoller),
             [bciIsEmirleri] = new(() => new HazirlaniyorModulu("İş Emirleri"), TumRoller),
-            [bciMusteriler] = new(() => new HazirlaniyorModulu("Müşteriler"), OnBuro),
-            [bciAraclar] = new(() => new HazirlaniyorModulu("Araçlar"), OnBuro),
-            [bciParcalar] = new(() => new HazirlaniyorModulu("Parça ve Stok"), TumRoller),
-            [bciPersonel] = new(() => new HazirlaniyorModulu("Personel"), [PersonelRolu.Yonetici]),
+            [bciMusteriler] = new(() => new MusteriModulu(), OnBuro),
+            [bciAraclar] = new(() => new AracModulu(), OnBuro),
+            [bciParcalar] = new(() => new ParcaModulu(), TumRoller),
+            [bciPersonel] = new(() => new PersonelModulu(), [PersonelRolu.Yonetici]),
         };
 
         foreach (var dugme in _modulKayitlari.Keys)

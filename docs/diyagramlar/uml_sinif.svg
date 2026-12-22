@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="1290" viewBox="0 0 2080 1290">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" fill="#1F4E8C" text-anchor="start" font-weight="700">UML Sınıf Diyagramı — Varlık (Entities) Katmanı</text>
+<text x="24.0" y="56.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5B6470" text-anchor="start" >Soyut sınıflar italik. + public, − private, # protected. Altı çizili = static. Tüm sınıflar BaseEntity'den türer.</text>
+<rect x="763.0" y="83.0" width="199.8" height="110.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="760.0" y="80.0" width="199.8" height="110.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="760.0" y="80.0" width="199.8" height="41.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="859.9" y="95.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«abstract»</text>
+<text x="859.9" y="112.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700" font-style="italic">BaseEntity</text>
+<text x="769.0" y="137.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Id : int</text>
+<text x="769.0" y="154.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ OlusturmaTarihi : DateTime</text>
+<text x="769.0" y="171.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ GuncellemeTarihi : DateTime?</text>
+<line x1="760.0" y1="182.0" x2="959.8" y2="182.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<rect x="1423.0" y="83.0" width="176.2" height="76.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1420.0" y="80.0" width="176.2" height="76.0" rx="0" ry="0" fill="white" stroke="#6B4FA0" stroke-width="1.5"/>
+<rect x="1420.0" y="80.0" width="176.2" height="41.0" rx="0" ry="0" fill="#F1ECFA" stroke="#6B4FA0" stroke-width="1.5"/>
+<text x="1508.1" y="95.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«interface»</text>
+<text x="1508.1" y="112.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#6B4FA0" text-anchor="middle" font-weight="700">ITutarHesaplanabilir</text>
+<line x1="1420.0" y1="129.0" x2="1596.2" y2="129.0" stroke="#6B4FA0" stroke-width="1.2"/>
+<text x="1429.0" y="145.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ToplamTutar() : decimal</text>
+<rect x="153.0" y="303.0" width="309.7" height="197.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="150.0" y="300.0" width="309.7" height="197.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="150.0" y="300.0" width="309.7" height="41.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="304.8" y="315.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«abstract»</text>
+<text x="304.8" y="332.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700" font-style="italic">Kisi</text>
+<text x="159.0" y="357.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Ad : string</text>
+<text x="159.0" y="374.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Soyad : string</text>
+<text x="159.0" y="391.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Telefon : string</text>
+<text x="159.0" y="408.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Eposta : string?</text>
+<text x="159.0" y="425.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ AdSoyad : string  {get}</text>
+<line x1="150.0" y1="436.0" x2="459.7" y2="436.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<text x="159.0" y="452.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" font-style="italic">+ KisiTuru : string  {abstract}</text>
+<text x="159.0" y="469.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" text-decoration="underline"># MetinDogrula(deger, alan, max) : string  {static}</text>
+<text x="159.0" y="486.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ToString() : string  {override}</text>
+<rect x="512.7" y="303.0" width="210.6" height="216.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="509.7" y="300.0" width="210.6" height="216.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="509.7" y="300.0" width="210.6" height="26.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="615.0" y="317.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Arac</text>
+<text x="518.7" y="342.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Plaka : string</text>
+<text x="518.7" y="359.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ SasiNo : string?</text>
+<text x="518.7" y="376.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Marka : string</text>
+<text x="518.7" y="393.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Model : string</text>
+<text x="518.7" y="410.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ModelYili : int</text>
+<text x="518.7" y="427.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ YakitTipi : YakitTipi</text>
+<text x="518.7" y="444.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Renk : string?</text>
+<text x="518.7" y="461.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Kilometre : int</text>
+<line x1="509.7" y1="472.0" x2="720.2" y2="472.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<text x="518.7" y="488.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KilometreGuncelle(yeniKm : int)</text>
+<text x="518.7" y="505.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Tanim : string  {get}</text>
+<rect x="813.2" y="303.0" width="394.4" height="386.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="810.2" y="300.0" width="394.4" height="386.0" rx="0" ry="0" fill="white" stroke="#D97706" stroke-width="1.5"/>
+<rect x="810.2" y="300.0" width="394.4" height="26.0" rx="0" ry="0" fill="#FEF3E2" stroke="#D97706" stroke-width="1.5"/>
+<text x="1007.4" y="317.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#D97706" text-anchor="middle" font-weight="700">IsEmri</text>
+<text x="819.2" y="342.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ IsEmriNo : string  {readOnly}</text>
+<text x="819.2" y="359.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Durum : IsEmriDurumu  {readOnly}</text>
+<text x="819.2" y="376.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Sikayet : string</text>
+<text x="819.2" y="393.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ArizaTespiti : string?</text>
+<text x="819.2" y="410.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ YapayZekaOnerisi : string?</text>
+<text x="819.2" y="427.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ GirisKilometresi : int</text>
+<text x="819.2" y="444.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ AcilisTarihi : DateTime</text>
+<text x="819.2" y="461.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ TahminiTeslimTarihi : DateTime?</text>
+<text x="819.2" y="478.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ TeslimTarihi : DateTime?</text>
+<text x="819.2" y="495.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ IskontoOrani : decimal</text>
+<text x="819.2" y="512.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KdvOrani : decimal</text>
+<text x="819.2" y="529.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >− _kalemler : List&lt;IsKalemi&gt;</text>
+<text x="819.2" y="546.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >− IzinliGecisler : Dictionary&lt;Durum, Durum[]&gt;</text>
+<line x1="810.2" y1="557.0" x2="1204.6" y2="557.0" stroke="#D97706" stroke-width="1.2"/>
+<text x="819.2" y="573.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" text-decoration="underline">+ Olustur(no, aracId, danismanId, sikayet, km) : IsEmri  {static}</text>
+<text x="819.2" y="590.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ DurumDegistir(yeni, personelId, not)</text>
+<text x="819.2" y="607.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ GecilebilecekDurumlar() : IReadOnlyList</text>
+<text x="819.2" y="624.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KalemEkle(kalem : IsKalemi)</text>
+<text x="819.2" y="641.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KalemSil(kalem : IsKalemi)</text>
+<text x="819.2" y="658.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ AraToplam / KdvTutari / GenelToplam : decimal</text>
+<text x="819.2" y="675.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ToplamTutar() : decimal</text>
+<rect x="1297.6" y="303.0" width="234.3" height="112.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1294.6" y="300.0" width="234.3" height="112.0" rx="0" ry="0" fill="white" stroke="#D97706" stroke-width="1.5"/>
+<rect x="1294.6" y="300.0" width="234.3" height="41.0" rx="0" ry="0" fill="#FEF3E2" stroke="#D97706" stroke-width="1.5"/>
+<text x="1411.8" y="315.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«abstract»</text>
+<text x="1411.8" y="332.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#D97706" text-anchor="middle" font-weight="700" font-style="italic">IsKalemi</text>
+<text x="1303.6" y="357.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Aciklama : string</text>
+<line x1="1294.6" y1="368.0" x2="1529.0" y2="368.0" stroke="#D97706" stroke-width="1.2"/>
+<text x="1303.6" y="384.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" font-style="italic">+ KalemTuru : string  {abstract}</text>
+<text x="1303.6" y="401.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" font-style="italic">+ ToplamTutar() : decimal  {abstract}</text>
+<rect x="1592.0" y="303.0" width="187.3" height="216.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1589.0" y="300.0" width="187.3" height="216.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="1589.0" y="300.0" width="187.3" height="26.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="1682.6" y="317.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Parca</text>
+<text x="1598.0" y="342.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ StokKodu : string</text>
+<text x="1598.0" y="359.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Ad : string</text>
+<text x="1598.0" y="376.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Marka : string?</text>
+<text x="1598.0" y="393.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ AlisFiyati : decimal</text>
+<text x="1598.0" y="410.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ SatisFiyati : decimal</text>
+<text x="1598.0" y="427.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ StokMiktari : int</text>
+<text x="1598.0" y="444.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KritikStokSeviyesi : int</text>
+<text x="1598.0" y="461.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KritikStoktaMi : bool  {get}</text>
+<line x1="1589.0" y1="472.0" x2="1776.2" y2="472.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<text x="1598.0" y="488.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ StokEkle(miktar : int)</text>
+<text x="1598.0" y="505.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ StokDus(miktar : int)</text>
+<rect x="1829.2" y="303.0" width="135.7" height="78.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1826.2" y="300.0" width="135.7" height="78.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="1826.2" y="300.0" width="135.7" height="26.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="1894.1" y="317.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">ParcaKategori</text>
+<text x="1835.2" y="342.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Ad : string</text>
+<text x="1835.2" y="359.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Aciklama : string?</text>
+<line x1="1826.2" y1="370.0" x2="1961.9" y2="370.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<rect x="33.0" y="693.0" width="190.9" height="165.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="30.0" y="690.0" width="190.9" height="165.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="30.0" y="690.0" width="190.9" height="26.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="125.4" y="707.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Personel</text>
+<text x="39.0" y="732.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KullaniciAdi : string</text>
+<text x="39.0" y="749.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ SifreHash : string</text>
+<text x="39.0" y="766.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Rol : PersonelRolu</text>
+<text x="39.0" y="783.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ UzmanlikAlani : string?</text>
+<text x="39.0" y="800.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ SaatlikUcret : decimal</text>
+<text x="39.0" y="817.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ AktifMi : bool</text>
+<line x1="30.0" y1="828.0" x2="220.9" y2="828.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<text x="39.0" y="844.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KisiTuru : string  {override}</text>
+<rect x="263.9" y="693.0" width="190.9" height="148.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="260.9" y="690.0" width="190.9" height="148.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="260.9" y="690.0" width="190.9" height="26.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="356.3" y="707.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Musteri</text>
+<text x="269.9" y="732.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Tip : MusteriTipi</text>
+<text x="269.9" y="749.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ FirmaAdi : string?</text>
+<text x="269.9" y="766.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ VergiNo : string?</text>
+<text x="269.9" y="783.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Adres : string?</text>
+<text x="269.9" y="800.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ GorunenAd : string  {get}</text>
+<line x1="260.9" y1="811.0" x2="451.8" y2="811.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<text x="269.9" y="827.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KisiTuru : string  {override}</text>
+<rect x="943.2" y="833.0" width="192.1" height="112.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="940.2" y="830.0" width="192.1" height="112.0" rx="0" ry="0" fill="white" stroke="#1F4E8C" stroke-width="1.5"/>
+<rect x="940.2" y="830.0" width="192.1" height="26.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="1036.3" y="847.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">IsEmriDurumGecmisi</text>
+<text x="949.2" y="872.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ EskiDurum : IsEmriDurumu?</text>
+<text x="949.2" y="889.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ YeniDurum : IsEmriDurumu</text>
+<text x="949.2" y="906.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Tarih : DateTime</text>
+<text x="949.2" y="923.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Not : string?</text>
+<line x1="940.2" y1="934.0" x2="1132.3" y2="934.0" stroke="#1F4E8C" stroke-width="1.2"/>
+<rect x="1267.6" y="693.0" width="240.6" height="114.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1264.6" y="690.0" width="240.6" height="114.0" rx="0" ry="0" fill="white" stroke="#D97706" stroke-width="1.5"/>
+<rect x="1264.6" y="690.0" width="240.6" height="26.0" rx="0" ry="0" fill="#FEF3E2" stroke="#D97706" stroke-width="1.5"/>
+<text x="1384.9" y="707.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#D97706" text-anchor="middle" font-weight="700">IscilikKalemi</text>
+<text x="1273.6" y="732.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Saat : decimal</text>
+<text x="1273.6" y="749.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ SaatlikUcret : decimal</text>
+<line x1="1264.6" y1="760.0" x2="1505.2" y2="760.0" stroke="#D97706" stroke-width="1.2"/>
+<text x="1273.6" y="776.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KalemTuru = "İşçilik"  {override}</text>
+<text x="1273.6" y="793.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ToplamTutar() = Saat × SaatlikUcret</text>
+<rect x="1548.2" y="693.0" width="240.6" height="114.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1545.2" y="690.0" width="240.6" height="114.0" rx="0" ry="0" fill="white" stroke="#D97706" stroke-width="1.5"/>
+<rect x="1545.2" y="690.0" width="240.6" height="26.0" rx="0" ry="0" fill="#FEF3E2" stroke="#D97706" stroke-width="1.5"/>
+<text x="1665.5" y="707.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#D97706" text-anchor="middle" font-weight="700">ParcaKalemi</text>
+<text x="1554.2" y="732.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ Miktar : int</text>
+<text x="1554.2" y="749.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ BirimFiyat : decimal</text>
+<line x1="1545.2" y1="760.0" x2="1785.8" y2="760.0" stroke="#D97706" stroke-width="1.2"/>
+<text x="1554.2" y="776.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ KalemTuru = "Parça"  {override}</text>
+<text x="1554.2" y="793.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >+ ToplamTutar() = Miktar × BirimFiyat</text>
+<path d="M859.9,250.0 L859.9,190.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="304.8" y1="250.0" x2="1894.1" y2="250.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="304.8" y1="250.0" x2="304.8" y2="300.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="615.0" y1="250.0" x2="615.0" y2="300.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="1007.4" y1="250.0" x2="1007.4" y2="300.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="1411.8" y1="250.0" x2="1411.8" y2="300.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="1682.6" y1="250.0" x2="1682.6" y2="300.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="1894.1" y1="250.0" x2="1894.1" y2="300.0" stroke="#3A4150" stroke-width="1.3"/>
+<path d="M1232.6,250.0 L1232.6,860.0 L1132.3,860.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M304.8,650.0 L304.8,497.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="125.4" y1="650.0" x2="356.3" y2="650.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="125.4" y1="650.0" x2="125.4" y2="690.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="356.3" y1="650.0" x2="356.3" y2="690.0" stroke="#3A4150" stroke-width="1.3"/>
+<path d="M1411.8,650.0 L1411.8,412.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1384.9" y1="650.0" x2="1665.5" y2="650.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="1384.9" y1="650.0" x2="1384.9" y2="690.0" stroke="#3A4150" stroke-width="1.3"/>
+<line x1="1665.5" y1="650.0" x2="1665.5" y2="690.0" stroke="#3A4150" stroke-width="1.3"/>
+<path d="M1164.6,300.0 L1164.6,200.0 L1460.0,200.0 L1460.0,156.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M1499.0,300.0 L1499.0,220.0 L1510.0,220.0 L1510.0,156.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="1604.2" y="174.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6B4FA0" text-anchor="start" font-style="italic">IsEmri ve IsKalemi uygular</text>
+<path d="M451.8,707.8 L615.0,707.8 L615.0,516.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M720.2,360.0 L810.2,360.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1294.6,340.0 L1204.6,340.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1036.3,830.0 L1036.3,686.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1785.8,724.2 L1813.8,724.2 L1813.8,483.6 L1776.2,483.6" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1776.2,340.0 L1826.2,340.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M70.0,855.0 L70.0,1070.0 L840.2,1070.0 L840.2,686.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M110.0,855.0 L110.0,1084.0 L885.2,1084.0 L885.2,686.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M150.0,855.0 L150.0,1098.0 L980.2,1098.0 L980.2,942.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M190.0,855.0 L190.0,1112.0 L1314.6,1112.0 L1314.6,804.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="1523.0" y="893.0" width="175.0" height="178.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1520.0" y="890.0" width="175.0" height="178.0" rx="0" ry="0" fill="white" stroke="#2F7D4A" stroke-width="1.5"/>
+<rect x="1520.0" y="890.0" width="175.0" height="41.0" rx="0" ry="0" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.5"/>
+<text x="1607.5" y="905.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«enumeration»</text>
+<text x="1607.5" y="922.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2F7D4A" text-anchor="middle" font-weight="700">IsEmriDurumu</text>
+<text x="1529.0" y="947.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Kabul = 1</text>
+<text x="1529.0" y="964.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >ArizaTespit = 2</text>
+<text x="1529.0" y="981.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >ParcaBekleniyor = 3</text>
+<text x="1529.0" y="998.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Onarimda = 4</text>
+<text x="1529.0" y="1015.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Hazir = 5</text>
+<text x="1529.0" y="1032.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >TeslimEdildi = 6</text>
+<text x="1529.0" y="1049.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >IptalEdildi = 7</text>
+<line x1="1520.0" y1="1060.0" x2="1695.0" y2="1060.0" stroke="#2F7D4A" stroke-width="1.2"/>
+<rect x="1718.0" y="893.0" width="165.0" height="110.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1715.0" y="890.0" width="165.0" height="110.0" rx="0" ry="0" fill="white" stroke="#2F7D4A" stroke-width="1.5"/>
+<rect x="1715.0" y="890.0" width="165.0" height="41.0" rx="0" ry="0" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.5"/>
+<text x="1797.5" y="905.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«enumeration»</text>
+<text x="1797.5" y="922.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2F7D4A" text-anchor="middle" font-weight="700">PersonelRolu</text>
+<text x="1724.0" y="947.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Yonetici = 1</text>
+<text x="1724.0" y="964.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >ServisDanismani = 2</text>
+<text x="1724.0" y="981.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Usta = 3</text>
+<line x1="1715.0" y1="992.0" x2="1880.0" y2="992.0" stroke="#2F7D4A" stroke-width="1.2"/>
+<rect x="1718.0" y="1017.0" width="165.0" height="93.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1715.0" y="1014.0" width="165.0" height="93.0" rx="0" ry="0" fill="white" stroke="#2F7D4A" stroke-width="1.5"/>
+<rect x="1715.0" y="1014.0" width="165.0" height="41.0" rx="0" ry="0" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.5"/>
+<text x="1797.5" y="1029.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«enumeration»</text>
+<text x="1797.5" y="1046.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2F7D4A" text-anchor="middle" font-weight="700">MusteriTipi</text>
+<text x="1724.0" y="1071.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Bireysel = 1</text>
+<text x="1724.0" y="1088.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Kurumsal = 2</text>
+<line x1="1715.0" y1="1099.0" x2="1880.0" y2="1099.0" stroke="#2F7D4A" stroke-width="1.2"/>
+<rect x="1903.0" y="893.0" width="150.0" height="144.0" rx="0" ry="0" fill="#00000012" stroke="none" stroke-width="1.2"/>
+<rect x="1900.0" y="890.0" width="150.0" height="144.0" rx="0" ry="0" fill="white" stroke="#2F7D4A" stroke-width="1.5"/>
+<rect x="1900.0" y="890.0" width="150.0" height="41.0" rx="0" ry="0" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.5"/>
+<text x="1975.0" y="905.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="middle" >«enumeration»</text>
+<text x="1975.0" y="922.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2F7D4A" text-anchor="middle" font-weight="700">YakitTipi</text>
+<text x="1909.0" y="947.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Benzin = 1</text>
+<text x="1909.0" y="964.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Dizel = 2</text>
+<text x="1909.0" y="981.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Lpg = 3</text>
+<text x="1909.0" y="998.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Hibrit = 4</text>
+<text x="1909.0" y="1015.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" >Elektrik = 5</text>
+<line x1="1900.0" y1="1026.0" x2="2050.0" y2="1026.0" stroke="#2F7D4A" stroke-width="1.2"/>
+<polygon points="30.0,1150.0 640.0,1150.0 650.0,1160.0 650.0,1226.1 30.0,1226.1" fill="#FFFBEA" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M640.0,1150.0 L640.0,1160.0 L650.0,1160.0" fill="none" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="38.0" y="1167.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Kapsülleme: Durum, IsEmriNo, AcilisTarihi dışarıdan değiştirilemez (private set).</text>
+<text x="38.0" y="1182.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Durum yalnızca DurumDegistir() ile, IzinliGecisler tablosuna uygun değişir; her</text>
+<text x="38.0" y="1197.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >değişiklik DurumGecmisi'ne yazılır. Kalemler dışarıya IReadOnlyCollection olarak açılır.</text>
+<text x="38.0" y="1212.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Çok biçimlilik: AraToplam = Σ kalem.ToplamTutar() — parça mı işçilik mi bilmeden.</text>
+<polygon points="859.9,190.0 868.0,204.8 851.7,204.8" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="304.8,497.0 313.0,511.9 296.7,511.9" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1411.8,412.0 1420.0,426.9 1403.6,426.9" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1460.0,156.0 1468.2,170.8 1451.8,170.8" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1510.0,156.0 1518.2,170.8 1501.8,170.8" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="457.8" y="701.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >1</text>
+<text x="621.0" y="532.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="621.0" y="701.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >Araclar</text>
+<text x="725.2" y="354.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >1</text>
+<text x="804.2" y="354.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="end" >0..*</text>
+<text x="765.2" y="376.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >IsEmirleri</text>
+<polygon points="1204.6,340.0 1217.8,334.5 1231.0,340.0 1217.8,345.5" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="1288.6" y="334.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="end" >0..*</text>
+<text x="1288.6" y="357.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="end" >Kalemler</text>
+<polygon points="1036.3,686.0 1041.8,699.2 1036.3,712.4 1030.7,699.2" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="1044.3" y="822.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >1..*</text>
+<text x="1044.3" y="730.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >DurumGecmisi</text>
+<text x="1791.8" y="718.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="1782.2" y="477.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >1  Parca</text>
+<text x="1781.2" y="334.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="1821.2" y="334.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="end" >1</text>
+<text x="1801.2" y="356.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Kategori</text>
+<text x="846.2" y="702.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="846.2" y="1066.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >Danisman  1</text>
+<text x="891.2" y="702.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="891.2" y="1080.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >Usta  0..1</text>
+<text x="986.2" y="958.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="986.2" y="1094.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >Personel  0..1</text>
+<text x="1320.6" y="820.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >0..*</text>
+<text x="1320.6" y="1108.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >Usta  0..1</text>
+</svg>

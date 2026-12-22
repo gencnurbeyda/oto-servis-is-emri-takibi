@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1130" viewBox="0 0 1560 1130">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" fill="#1F4E8C" text-anchor="start" font-weight="700">UML Kullanım Senaryosu (Use-Case) Diyagramı</text>
+<text x="24.0" y="56.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5B6470" text-anchor="start" >Aktörler, sistemdeki rollerdir (PersonelRolu). Yetkiler iş katmanında Oturum.YetkiKontrol() ile denetlenir.</text>
+<rect x="300.0" y="80.0" width="1040.0" height="1030.0" rx="10" ry="10" fill="#FBFCFE" stroke="#1F4E8C" stroke-width="1.6"/>
+<text x="820.0" y="106.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#1F4E8C" text-anchor="middle" font-weight="700">Oto Servis İş Emri Takibi Sistemi</text>
+<circle cx="130.0" cy="110.0" r="10.0" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="120.0" x2="130.0" y2="148.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="112.0" y1="130.0" x2="148.0" y2="130.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="148.0" x2="116.0" y2="170.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="148.0" x2="144.0" y2="170.0" stroke="#3A4150" stroke-width="1.6"/>
+<text x="130.0" y="190.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Personel</text>
+<text x="130.0" y="206.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">(tüm roller)</text>
+<circle cx="130.0" cy="370.0" r="10.0" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="380.0" x2="130.0" y2="408.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="112.0" y1="390.0" x2="148.0" y2="390.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="408.0" x2="116.0" y2="430.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="408.0" x2="144.0" y2="430.0" stroke="#3A4150" stroke-width="1.6"/>
+<text x="130.0" y="450.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Yönetici</text>
+<circle cx="130.0" cy="690.0" r="10.0" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="700.0" x2="130.0" y2="728.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="112.0" y1="710.0" x2="148.0" y2="710.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="728.0" x2="116.0" y2="750.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="130.0" y1="728.0" x2="144.0" y2="750.0" stroke="#3A4150" stroke-width="1.6"/>
+<text x="130.0" y="770.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Servis</text>
+<text x="130.0" y="786.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Danışmanı</text>
+<circle cx="1450.0" cy="660.0" r="10.0" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="1450.0" y1="670.0" x2="1450.0" y2="698.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="1432.0" y1="680.0" x2="1468.0" y2="680.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="1450.0" y1="698.0" x2="1436.0" y2="720.0" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="1450.0" y1="698.0" x2="1464.0" y2="720.0" stroke="#3A4150" stroke-width="1.6"/>
+<text x="1450.0" y="740.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Usta</text>
+<circle cx="1450.0" cy="910.0" r="10.0" fill="white" stroke="#6B4FA0" stroke-width="1.6"/>
+<line x1="1450.0" y1="920.0" x2="1450.0" y2="948.0" stroke="#6B4FA0" stroke-width="1.6"/>
+<line x1="1432.0" y1="930.0" x2="1468.0" y2="930.0" stroke="#6B4FA0" stroke-width="1.6"/>
+<line x1="1450.0" y1="948.0" x2="1436.0" y2="970.0" stroke="#6B4FA0" stroke-width="1.6"/>
+<line x1="1450.0" y1="948.0" x2="1464.0" y2="970.0" stroke="#6B4FA0" stroke-width="1.6"/>
+<text x="1450.0" y="990.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Claude API</text>
+<text x="1450.0" y="1006.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">(dış sistem)</text>
+<text x="1450.0" y="888.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6B4FA0" text-anchor="middle" >«sistem»</text>
+<path d="M108.0,720.0 L40.0,720.0 L40.0,140.0 L108.0,140.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M156.0,410.0 L180.0,410.0 L180.0,712.0 L156.0,712.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="186.0" y="560.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="start" font-style="italic">Yönetici, danışmanın</text>
+<text x="186.0" y="574.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="start" font-style="italic">her işini yapabilir</text>
+<path d="M1450.0,650.0 L1450.0,60.0 L170.0,60.0 L170.0,98.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="1442.0" y="76.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="end" font-style="italic">Usta da bir Personel'dir</text>
+<ellipse cx="470.0" cy="140.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="470.0" y="144.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Giriş Yap</text>
+<ellipse cx="530.0" cy="192.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="530.0" y="196.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Şifresini Değiştir</text>
+<ellipse cx="600.0" cy="247.0" rx="110.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="600.0" y="251.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Gösterge Panelini İncele</text>
+<ellipse cx="670.0" cy="300.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="670.0" y="297.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş Emirlerini</text>
+<text x="670.0" y="312.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Listele / Filtrele</text>
+<line x1="152.0" y1="130.0" x2="370.0" y2="140.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="130.0" x2="430.0" y2="192.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="130.0" x2="490.0" y2="247.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="130.0" x2="570.0" y2="300.0" stroke="#3A4150" stroke-width="1.2"/>
+<ellipse cx="840.0" cy="140.0" rx="90.0" ry="23.0" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="840.0" y="137.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Şifre Doğrula</text>
+<text x="840.0" y="152.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(PBKDF2)</text>
+<path d="M570.0,140.0 L750.0,140.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<ellipse cx="520.0" cy="370.0" rx="120.0" ry="25.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="520.0" y="367.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Personel Yönet</text>
+<text x="520.0" y="382.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(ekle, pasife al, şifre sıfırla)</text>
+<ellipse cx="520.0" cy="425.0" rx="105.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="520.0" y="429.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Parça / Kategori Sil</text>
+<ellipse cx="520.0" cy="478.0" rx="105.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="520.0" y="475.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İlk Kurulum</text>
+<text x="520.0" y="490.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(ilk yönetici hesabı)</text>
+<line x1="152.0" y1="390.0" x2="400.0" y2="370.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="390.0" x2="415.0" y2="425.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="390.0" x2="415.0" y2="478.0" stroke="#3A4150" stroke-width="1.2"/>
+<ellipse cx="520.0" cy="532.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="520.0" y="536.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Müşteri Yönet</text>
+<ellipse cx="520.0" cy="586.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="520.0" y="590.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Araç Yönet</text>
+<ellipse cx="480.0" cy="645.0" rx="105.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="480.0" y="642.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Parça ve Stok Yönet</text>
+<text x="480.0" y="657.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(stok girişi)</text>
+<ellipse cx="470.0" cy="815.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="470.0" y="819.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş Emri Aç</text>
+<ellipse cx="540.0" cy="868.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="540.0" y="872.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İskonto / KDV Belirle</text>
+<ellipse cx="610.0" cy="921.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="610.0" y="925.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Aracı Teslim Et</text>
+<ellipse cx="680.0" cy="974.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="680.0" y="978.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş Emrini İptal Et</text>
+<line x1="152.0" y1="710.0" x2="420.0" y2="532.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="420.0" y2="586.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="375.0" y2="645.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="370.0" y2="815.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="440.0" y2="868.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="510.0" y2="921.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="580.0" y2="974.0" stroke="#3A4150" stroke-width="1.2"/>
+<ellipse cx="840.0" cy="650.0" rx="105.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="840.0" y="647.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Durumu Güncelle</text>
+<text x="840.0" y="662.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(geçiş kurallarıyla)</text>
+<ellipse cx="840.0" cy="728.0" rx="100.0" ry="23.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="840.0" y="732.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Arıza Tespitini Gir</text>
+<ellipse cx="840.0" cy="806.0" rx="115.0" ry="25.0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="840.0" y="803.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş Kalemlerini Yönet</text>
+<text x="840.0" y="818.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(parça / işçilik ekle, sil)</text>
+<line x1="152.0" y1="710.0" x2="735.0" y2="650.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="1428.0" y1="680.0" x2="945.0" y2="650.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="740.0" y2="728.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="1428.0" y1="680.0" x2="940.0" y2="728.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="152.0" y1="710.0" x2="725.0" y2="806.0" stroke="#3A4150" stroke-width="1.2"/>
+<line x1="1428.0" y1="680.0" x2="955.0" y2="806.0" stroke="#3A4150" stroke-width="1.2"/>
+<ellipse cx="1170.0" cy="545.0" rx="100.0" ry="23.0" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="1170.0" y="549.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Durum Geçmişine Yaz</text>
+<path d="M899.5,631.1 L1111.4,563.6" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<ellipse cx="1170.0" cy="900.0" rx="100.0" ry="23.0" fill="#F1ECFA" stroke="#6B4FA0" stroke-width="1.4"/>
+<text x="1170.0" y="897.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Yapay Zekâ Teşhis</text>
+<text x="1170.0" y="912.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Önerisi Al</text>
+<path d="M1129.6,879.0 L880.4,749.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="1270.0" y1="900.0" x2="1428.0" y2="930.0" stroke="#6B4FA0" stroke-width="1.2"/>
+<line x1="1428.0" y1="680.0" x2="1196.0" y2="877.8" stroke="#3A4150" stroke-width="1.2"/>
+<ellipse cx="840.0" cy="882.0" rx="80.0" ry="23.0" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="840.0" y="886.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Stoktan Düş</text>
+<path d="M840.0,831.0 L840.0,859.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<ellipse cx="940.0" cy="955.0" rx="100.0" ry="23.0" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.4"/>
+<text x="940.0" y="952.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Fatura / İş Emri</text>
+<text x="940.0" y="967.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >PDF Çıktısı Al</text>
+<path d="M848.7,945.6 L701.3,930.4" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<ellipse cx="680.0" cy="1050.0" rx="95.0" ry="23.0" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="680.0" y="1047.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Parçaları Stoka</text>
+<text x="680.0" y="1062.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Geri Al</text>
+<path d="M680.0,997.0 L680.0,1027.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="1000.0,300.0 1310.0,300.0 1320.0,310.0 1320.0,376.1 1000.0,376.1" fill="#FFFBEA" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M1310.0,300.0 L1310.0,310.0 L1320.0,310.0" fill="none" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="1008.0" y="317.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Usta: teslim/iptal yapamaz, iskonto-KDV</text>
+<text x="1008.0" y="332.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >değiştiremez, müşteri-araç-parça kaydedemez.</text>
+<text x="1008.0" y="347.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Bu kurallar arayüzde düğme gizlenerek ve</text>
+<text x="1008.0" y="362.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >iş katmanında YetkiException ile korunur.</text>
+<text x="1326.0" y="1096.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5B6470" text-anchor="end" font-style="italic">Gri: başka senaryoya dahil edilen (include) sistem adımları.</text>
+<polygon points="108.0,140.0 93.2,148.2 93.2,131.8" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="156.0,712.0 170.8,703.8 170.8,720.2" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="170.0,98.0 161.8,83.2 178.2,83.2" fill="white" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M739.0,145.5 L750.0,140.0 L739.0,134.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="632.1" y="125.0" width="55.7" height="16.0" fill="white"/>
+<text x="660.0" y="136.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#1D232E" text-anchor="middle" >«include»</text>
+<path d="M1102.6,572.2 L1111.4,563.6 L1099.3,561.7" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="977.6" y="582.3" width="55.7" height="16.0" fill="white"/>
+<text x="1005.5" y="593.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#1D232E" text-anchor="middle" >«include»</text>
+<path d="M892.7,749.2 L880.4,749.0 L887.6,759.0" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="977.4" y="799.0" width="55.3" height="16.0" fill="white"/>
+<text x="1005.0" y="810.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#1D232E" text-anchor="middle" >«extend»</text>
+<path d="M834.5,848.0 L840.0,859.0 L845.5,848.0" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="812.1" y="830.0" width="55.7" height="16.0" fill="white"/>
+<text x="840.0" y="841.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#1D232E" text-anchor="middle" >«include»</text>
+<path d="M712.8,926.1 L701.3,930.4 L711.6,937.0" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="747.4" y="923.0" width="55.3" height="16.0" fill="white"/>
+<text x="775.0" y="934.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#1D232E" text-anchor="middle" >«extend»</text>
+<path d="M674.5,1016.0 L680.0,1027.0 L685.5,1016.0" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="652.1" y="997.0" width="55.7" height="16.0" fill="white"/>
+<text x="680.0" y="1008.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#1D232E" text-anchor="middle" >«include»</text>
+</svg>

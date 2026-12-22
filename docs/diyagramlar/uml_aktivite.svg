@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1560" viewBox="0 0 1440 1560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" fill="#1F4E8C" text-anchor="start" font-weight="700">UML Aktivite Diyagramı — İş Emri Yaşam Döngüsü</text>
+<text x="24.0" y="56.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5B6470" text-anchor="start" >Kulvarlar (swimlane) işi kimin yaptığını gösterir. Durum adları IsEmriDurumu enum değerleridir.</text>
+<rect x="20.0" y="76.0" width="270.0" height="1464.0" rx="0" ry="0" fill="#FAFBFD" stroke="#C9CFD8" stroke-width="1"/>
+<rect x="20.0" y="76.0" width="270.0" height="34.0" rx="0" ry="0" fill="#E8F0FB" stroke="#C9CFD8" stroke-width="1"/>
+<text x="155.0" y="98.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Müşteri</text>
+<rect x="290.0" y="76.0" width="430.0" height="1464.0" rx="0" ry="0" fill="white" stroke="#C9CFD8" stroke-width="1"/>
+<rect x="290.0" y="76.0" width="430.0" height="34.0" rx="0" ry="0" fill="#E8F0FB" stroke="#C9CFD8" stroke-width="1"/>
+<text x="505.0" y="98.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Servis Danışmanı</text>
+<rect x="720.0" y="76.0" width="360.0" height="1464.0" rx="0" ry="0" fill="#FAFBFD" stroke="#C9CFD8" stroke-width="1"/>
+<rect x="720.0" y="76.0" width="360.0" height="34.0" rx="0" ry="0" fill="#E8F0FB" stroke="#C9CFD8" stroke-width="1"/>
+<text x="900.0" y="98.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Usta</text>
+<rect x="1080.0" y="76.0" width="340.0" height="1464.0" rx="0" ry="0" fill="white" stroke="#C9CFD8" stroke-width="1"/>
+<rect x="1080.0" y="76.0" width="340.0" height="34.0" rx="0" ry="0" fill="#E8F0FB" stroke="#C9CFD8" stroke-width="1"/>
+<text x="1250.0" y="98.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#1F4E8C" text-anchor="middle" font-weight="700">Sistem (iş katmanı + veritabanı)</text>
+<rect x="55.0" y="169.0" width="200.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="155.0" y="192.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Aracı servise getirir,</text>
+<text x="155.0" y="207.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >şikâyetini anlatır</text>
+<polygon points="420.0,244.0 495.0,275.0 420.0,306.0 345.0,275.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="420.0" y="272.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Müşteri</text>
+<text x="420.0" y="286.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >kayıtlı mı?</text>
+<rect x="527.0" y="256.5" width="170.0" height="37.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="612.0" y="279.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Müşteriyi kaydet</text>
+<polygon points="420.0,332.0 433.0,345.0 420.0,358.0 407.0,345.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="420.0,379.0 495.0,410.0 420.0,441.0 345.0,410.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="420.0" y="407.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Araç</text>
+<text x="420.0" y="421.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >kayıtlı mı?</text>
+<rect x="527.0" y="384.0" width="170.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="612.0" y="407.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Aracı kaydet</text>
+<text x="612.0" y="422.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(plaka, km)</text>
+<polygon points="420.0,465.0 433.0,478.0 420.0,491.0 407.0,478.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="295.0" y="519.0" width="250.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="420.0" y="542.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş emri aç: şikâyet, giriş km,</text>
+<text x="420.0" y="557.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >usta, tahmini teslim</text>
+<rect x="1120.0" y="519.0" width="260.0" height="52.0" rx="12" ry="12" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="1250.0" y="542.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş emri no üret (IE-2026-xxxx)</text>
+<text x="1250.0" y="557.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Durum = Kabul, geçmişe yaz</text>
+<rect x="795.0" y="599.0" width="210.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="900.0" y="622.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Aracı incele</text>
+<text x="900.0" y="637.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(Durum: Arıza Tespiti)</text>
+<polygon points="900.0,674.0 970.0,705.0 900.0,736.0 830.0,705.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="900.0" y="702.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Yapay zekâ</text>
+<text x="900.0" y="716.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >önerisi?</text>
+<rect x="1115.0" y="679.0" width="270.0" height="52.0" rx="12" ry="12" fill="#F1ECFA" stroke="#6B4FA0" stroke-width="1.4"/>
+<text x="1250.0" y="702.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Claude API'ye iş emri ve araç</text>
+<text x="1250.0" y="717.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >geçmişini gönder, öneriyi kaydet</text>
+<polygon points="900.0,762.0 913.0,775.0 900.0,788.0 887.0,775.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="805.0" y="816.5" width="190.0" height="37.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="900.0" y="839.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Arıza tespitini yaz</text>
+<rect x="315.0" y="809.0" width="210.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="420.0" y="832.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Müşteriye bilgi ver,</text>
+<text x="420.0" y="847.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >fiyat onayı iste</text>
+<polygon points="420.0,889.0 500.0,920.0 420.0,951.0 340.0,920.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="420.0" y="917.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Müşteri</text>
+<text x="420.0" y="931.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >onaylıyor mu?</text>
+<rect x="537.0" y="894.0" width="150.0" height="52.0" rx="12" ry="12" fill="white" stroke="#B42318" stroke-width="1.4"/>
+<text x="612.0" y="917.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İş emrini</text>
+<text x="612.0" y="932.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >iptal et</text>
+<rect x="1125.0" y="894.0" width="250.0" height="52.0" rx="12" ry="12" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="1250.0" y="917.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Kullanılan parçaları stoka</text>
+<text x="1250.0" y="932.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >geri al, Durum = İptal</text>
+<polygon points="420.0,974.0 495.0,1005.0 420.0,1036.0 345.0,1005.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="420.0" y="1002.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Parça stokta</text>
+<text x="420.0" y="1016.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >var mı?</text>
+<rect x="522.0" y="979.0" width="180.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="612.0" y="1002.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Parça tedarik, stok</text>
+<text x="612.0" y="1017.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >girişi (Parça Bekleniyor)</text>
+<polygon points="420.0,1065.0 433.0,1078.0 420.0,1091.0 407.0,1078.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="800.0" y="1052.0" width="200.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="900.0" y="1075.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Onarımı yap</text>
+<text x="900.0" y="1090.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(Durum: Onarımda)</text>
+<rect x="800.0" y="1129.0" width="200.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="900.0" y="1152.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Parça / işçilik</text>
+<text x="900.0" y="1167.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >kalemlerini ekle</text>
+<rect x="1130.0" y="1129.0" width="240.0" height="52.0" rx="12" ry="12" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="1250.0" y="1152.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Stoktan düş; ara toplam,</text>
+<text x="1250.0" y="1167.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >iskonto, KDV hesapla</text>
+<rect x="800.0" y="1206.0" width="200.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="900.0" y="1229.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >İşi bitir</text>
+<text x="900.0" y="1244.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >(Durum: Teslime Hazır)</text>
+<polygon points="420.0,1279.0 495.0,1310.0 420.0,1341.0 345.0,1310.0" fill="#FFF8E6" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="420.0" y="1307.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Son kontrol</text>
+<text x="420.0" y="1321.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >uygun mu?</text>
+<rect x="325.0" y="1371.5" width="190.0" height="37.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="420.0" y="1394.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Aracı teslim et</text>
+<rect x="1140.0" y="1364.0" width="220.0" height="52.0" rx="12" ry="12" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.4"/>
+<text x="1250.0" y="1387.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Teslim tarihini yaz,</text>
+<text x="1250.0" y="1402.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >iş emrini kilitle</text>
+<rect x="320.0" y="1439.0" width="200.0" height="52.0" rx="12" ry="12" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.4"/>
+<text x="420.0" y="1462.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Servis faturasını</text>
+<text x="420.0" y="1477.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >PDF olarak yazdır</text>
+<rect x="60.0" y="1439.0" width="190.0" height="52.0" rx="12" ry="12" fill="white" stroke="#1F4E8C" stroke-width="1.4"/>
+<text x="155.0" y="1462.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >Aracı teslim alır,</text>
+<text x="155.0" y="1477.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#1D232E" text-anchor="middle" >ödemeyi yapar</text>
+<path d="M155.0,146.0 L155.0,169.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M255.0,195.0 L420.0,195.0 L420.0,244.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M495.0,275.0 L527.0,275.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M612.0,293.5 L612.0,345.0 L433.0,345.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,306.0 L420.0,332.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,358.0 L420.0,379.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M495.0,410.0 L527.0,410.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M612.0,436.0 L612.0,478.0 L433.0,478.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,441.0 L420.0,465.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,491.0 L420.0,519.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M545.0,545.0 L1120.0,545.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1250.0,571.0 L1250.0,625.0 L1005.0,625.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M900.0,651.0 L900.0,674.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M970.0,705.0 L1115.0,705.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1250.0,731.0 L1250.0,775.0 L913.0,775.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M900.0,736.0 L900.0,762.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M900.0,788.0 L900.0,816.5" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M805.0,835.0 L525.0,835.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,861.0 L420.0,889.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M500.0,920.0 L537.0,920.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M687.0,920.0 L1125.0,920.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1250.0,946.0 L1250.0,977.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,951.0 L420.0,974.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M495.0,1005.0 L522.0,1005.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M612.0,1031.0 L612.0,1078.0 L433.0,1078.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,1036.0 L420.0,1065.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,1091.0 L420.0,1108.0 L742.0,1108.0 L742.0,1068.0 L800.0,1068.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M900.0,1104.0 L900.0,1129.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1000.0,1155.0 L1130.0,1155.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1250.0,1181.0 L1250.0,1232.0 L1000.0,1232.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M800.0,1232.0 L420.0,1232.0 L420.0,1279.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M495.0,1310.0 L768.0,1310.0 L768.0,1090.0 L800.0,1090.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M420.0,1341.0 L420.0,1371.5" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M515.0,1390.0 L1140.0,1390.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1250.0,1416.0 L1250.0,1465.0 L520.0,1465.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M320.0,1465.0 L250.0,1465.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M155.0,1491.0 L155.0,1515.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="28.0,560.0 268.0,560.0 278.0,570.0 278.0,651.6 28.0,651.6" fill="#FFFBEA" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M268.0,560.0 L268.0,570.0 L278.0,570.0" fill="none" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="36.0" y="577.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Durum geçişleri IsEmri içindeki</text>
+<text x="36.0" y="592.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >IzinliGecisler tablosuyla denetlenir;</text>
+<text x="36.0" y="607.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >kural dışı geçiş IsKuraliException</text>
+<text x="36.0" y="622.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >fırlatır. Her geçiş DurumGecmisi'ne</text>
+<text x="36.0" y="637.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >tarih ve personelle kaydedilir.</text>
+<polygon points="28.0,1000.0 268.0,1000.0 278.0,1010.0 278.0,1076.1 28.0,1076.1" fill="#FFFBEA" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M268.0,1000.0 L268.0,1010.0 L278.0,1010.0" fill="none" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="36.0" y="1017.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Teslim ve iptal kararları</text>
+<text x="36.0" y="1032.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >müşteriyle ilgili olduğu için</text>
+<text x="36.0" y="1047.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >yalnız Yönetici ve Servis</text>
+<text x="36.0" y="1062.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Danışmanı tarafından verilir.</text>
+<polygon points="1100.0,1268.0 1390.0,1268.0 1400.0,1278.0 1400.0,1328.6 1100.0,1328.6" fill="#FFFBEA" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M1390.0,1268.0 L1390.0,1278.0 L1400.0,1278.0" fill="none" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="1108.0" y="1285.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Kalemsiz iş emri teslim edilemez.</text>
+<text x="1108.0" y="1300.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Teslim edilen / iptal edilen iş</text>
+<text x="1108.0" y="1315.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >salt okunur olur (DuzenlenebilirMi).</text>
+<circle cx="155.0" cy="135.0" r="11" fill="#3A4150" stroke="#3A4150" stroke-width="1.3"/>
+<circle cx="155.0" cy="1528.0" r="13" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<circle cx="155.0" cy="1528.0" r="8" fill="#3A4150" stroke="#3A4150" stroke-width="1.3"/>
+<circle cx="1250.0" cy="990.0" r="13" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<circle cx="1250.0" cy="990.0" r="8" fill="#3A4150" stroke="#3A4150" stroke-width="1.3"/>
+<polygon points="155.0,169.0 150.1,158.0 159.9,158.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,244.0 415.1,233.0 424.9,233.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="527.0,275.0 516.0,279.9 516.0,270.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="498.0" y="267.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[hayır]</text>
+<polygon points="433.0,345.0 444.0,340.1 444.0,349.9" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,332.0 415.1,321.0 424.9,321.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="428.0" y="321.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[evet]</text>
+<polygon points="420.0,379.0 415.1,368.0 424.9,368.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="527.0,410.0 516.0,414.9 516.0,405.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="498.0" y="402.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[hayır]</text>
+<polygon points="433.0,478.0 444.0,473.1 444.0,482.9" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,465.0 415.1,454.0 424.9,454.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="428.0" y="456.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[evet]</text>
+<polygon points="420.0,519.0 415.1,508.0 424.9,508.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1120.0,545.0 1109.0,550.0 1109.0,540.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1005.0,625.0 1016.0,620.0 1016.0,630.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="900.0,674.0 895.0,663.0 905.0,663.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1115.0,705.0 1104.0,710.0 1104.0,700.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="974.0" y="697.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[evet]</text>
+<polygon points="913.0,775.0 924.0,770.0 924.0,780.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="900.0,762.0 895.0,751.0 905.0,751.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="908.0" y="751.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[hayır]</text>
+<polygon points="900.0,816.5 895.0,805.5 905.0,805.5" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="525.0,835.0 536.0,830.0 536.0,840.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,889.0 415.1,878.0 424.9,878.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="537.0,920.0 526.0,925.0 526.0,915.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="504.0" y="912.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[hayır]</text>
+<polygon points="1125.0,920.0 1114.0,925.0 1114.0,915.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1250.0,977.0 1245.0,966.0 1255.0,966.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,974.0 415.1,963.0 424.9,963.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="428.0" y="967.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[evet]</text>
+<polygon points="522.0,1005.0 511.0,1010.0 511.0,1000.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="498.0" y="997.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[hayır]</text>
+<polygon points="433.0,1078.0 444.0,1073.0 444.0,1083.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,1065.0 415.1,1054.0 424.9,1054.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="428.0" y="1051.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[evet]</text>
+<polygon points="800.0,1068.0 789.0,1073.0 789.0,1063.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="900.0,1129.0 895.0,1118.0 905.0,1118.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1130.0,1155.0 1119.0,1160.0 1119.0,1150.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="1000.0,1232.0 1011.0,1227.0 1011.0,1237.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="420.0,1279.0 415.1,1268.0 424.9,1268.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="800.0,1090.0 789.0,1095.0 789.0,1085.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="500.0" y="1302.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[hayır] (Hazır → Onarımda)</text>
+<polygon points="420.0,1371.5 415.1,1360.5 424.9,1360.5" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="428.0" y="1356.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[evet]</text>
+<polygon points="1140.0,1390.0 1129.0,1395.0 1129.0,1385.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="520.0,1465.0 531.0,1460.0 531.0,1470.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="250.0,1465.0 261.0,1460.0 261.0,1470.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="155.0,1515.0 150.1,1504.0 159.9,1504.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+</svg>

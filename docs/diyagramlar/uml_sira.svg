@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1300" viewBox="0 0 1480 1300">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" fill="#1F4E8C" text-anchor="start" font-weight="700">UML Sıralama (Sequence) Diyagramı — Yapay Zekâ Teşhis Önerisi</text>
+<text x="24.0" y="56.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5B6470" text-anchor="start" >Mesaj adları koddaki metotlardır (IsEmriDetayFormu.YapayZekaOnerisiAlAsync, YapayZekaServisi.TeshisOnerAsync).</text>
+<circle cx="80.0" cy="88.2" r="6.2" fill="white" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="80.0" y1="94.4" x2="80.0" y2="111.8" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="68.8" y1="100.6" x2="91.2" y2="100.6" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="80.0" y1="111.8" x2="71.3" y2="125.4" stroke="#3A4150" stroke-width="1.6"/>
+<line x1="80.0" y1="111.8" x2="88.7" y2="125.4" stroke="#3A4150" stroke-width="1.6"/>
+<text x="80.0" y="137.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1D232E" text-anchor="middle" font-weight="700">Usta</text>
+<line x1="80.0" y1="162.0" x2="80.0" y2="1260.0" stroke="#9AA3B0" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="222.9" y="90.0" width="154.3" height="50.0" rx="0" ry="0" fill="#E8F0FB" stroke="#1F4E8C" stroke-width="1.5"/>
+<text x="300.0" y="108.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="middle" >«form (UI)»</text>
+<text x="300.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#1F4E8C" text-anchor="middle" font-weight="700">IsEmriDetayFormu</text>
+<line x1="300.0" y1="140.0" x2="300.0" y2="1260.0" stroke="#9AA3B0" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="525.0" y="90.0" width="150.0" height="50.0" rx="0" ry="0" fill="#FEF3E2" stroke="#D97706" stroke-width="1.5"/>
+<text x="600.0" y="108.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="middle" >«servis (Business)»</text>
+<text x="600.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#D97706" text-anchor="middle" font-weight="700">YapayZekaServisi</text>
+<line x1="600.0" y1="140.0" x2="600.0" y2="1260.0" stroke="#9AA3B0" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="759.5" y="90.0" width="241.0" height="50.0" rx="0" ry="0" fill="#E7F4EC" stroke="#2F7D4A" stroke-width="1.5"/>
+<text x="880.0" y="108.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="middle" >«DataAccess»</text>
+<text x="880.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2F7D4A" text-anchor="middle" font-weight="700">UnitOfWork / IsEmriRepository</text>
+<line x1="880.0" y1="140.0" x2="880.0" y2="1260.0" stroke="#9AA3B0" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="1055.0" y="90.0" width="150.0" height="50.0" rx="0" ry="0" fill="#F4F5F7" stroke="#5B6470" stroke-width="1.5"/>
+<text x="1130.0" y="108.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="middle" >«veritabanı»</text>
+<text x="1130.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#5B6470" text-anchor="middle" font-weight="700">PostgreSQL</text>
+<line x1="1130.0" y1="140.0" x2="1130.0" y2="1260.0" stroke="#9AA3B0" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="1275.0" y="90.0" width="150.0" height="50.0" rx="0" ry="0" fill="#F1ECFA" stroke="#6B4FA0" stroke-width="1.5"/>
+<text x="1350.0" y="108.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#5B6470" text-anchor="middle" >«dış sistem»</text>
+<text x="1350.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#6B4FA0" text-anchor="middle" font-weight="700">Claude API</text>
+<line x1="1350.0" y1="140.0" x2="1350.0" y2="1260.0" stroke="#9AA3B0" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="294.0" y="190.0" width="12.0" height="1025.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="594.0" y="268.0" width="12.0" height="802.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="874.0" y="395.0" width="12.0" height="90.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="874.0" y="515.0" width="12.0" height="90.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="874.0" y="915.0" width="12.0" height="115.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="1124.0" y="422.0" width="12.0" height="33.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="1124.0" y="542.0" width="12.0" height="33.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="1124.0" y="972.0" width="12.0" height="28.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<rect x="1344.0" y="690.0" width="12.0" height="45.0" rx="0" ry="0" fill="#DCE6F5" stroke="#1F4E8C" stroke-width="1.1"/>
+<path d="M80.0,190.0 L294.0,190.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M306.0,210.0 L346.0,210.0 L346.0,234.0 L312.0,234.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M306.0,268.0 L594.0,268.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M594.0,340.0 L306.0,340.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M606.0,395.0 L874.0,395.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M886.0,422.0 L1124.0,422.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1124.0,455.0 L886.0,455.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M874.0,485.0 L606.0,485.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M606.0,515.0 L874.0,515.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M886.0,542.0 L1124.0,542.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1124.0,575.0 L886.0,575.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M874.0,605.0 L606.0,605.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M606.0,628.0 L646.0,628.0 L646.0,652.0 L612.0,652.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M606.0,690.0 L1344.0,690.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1344.0,735.0 L606.0,735.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M594.0,810.0 L306.0,810.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M606.0,852.0 L646.0,852.0 L646.0,876.0 L612.0,876.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M606.0,915.0 L874.0,915.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M606.0,945.0 L874.0,945.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M886.0,972.0 L1124.0,972.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M1124.0,1000.0 L886.0,1000.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M874.0,1030.0 L606.0,1030.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M594.0,1070.0 L306.0,1070.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M294.0,1135.0 L80.0,1135.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M306.0,1165.0 L346.0,1165.0 L346.0,1189.0 L312.0,1189.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M294.0,1215.0 L80.0,1215.0" fill="none" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="700.0,1110.0 1250.0,1110.0 1260.0,1120.0 1260.0,1170.6 700.0,1170.6" fill="#FFFBEA" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M1250.0,1110.0 L1250.0,1120.0 L1260.0,1120.0" fill="none" stroke="#B59B3B" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="708.0" y="1127.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >async / await: Claude'un cevabı saniyeler sürebilir; bu sırada arayüz donmaz.</text>
+<text x="708.0" y="1142.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >Hatalar her zaman IsKuraliException'a çevrilir; form Mesaj.Hata() ile gösterir.</text>
+<text x="708.0" y="1157.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5A4A12" text-anchor="start" >API anahtarı koda yazılmaz: appsettings.Local.json veya ortam değişkeninden okunur.</text>
+<polygon points="294.0,190.0 283.0,194.9 283.0,185.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="112.2" y="171.5" width="149.5" height="16.5" fill="white"/>
+<text x="187.0" y="183.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >"Teşhis Önerisi Al" tıklar</text>
+<polygon points="312.0,234.0 323.0,229.1 323.0,238.9" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="353.0" y="214.5" width="239.2" height="16.5" fill="white"/>
+<text x="356.0" y="226.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >ShowOverlayForm()  — bekleme göstergesi</text>
+<polygon points="594.0,268.0 583.0,272.9 583.0,263.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="354.7" y="249.5" width="190.7" height="16.5" fill="white"/>
+<text x="450.0" y="261.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >await TeshisOnerAsync(isEmriId)</text>
+<rect x="250.0" y="285.0" width="1190.0" height="77.0" rx="0" ry="0" fill="none" stroke="#6B7280" stroke-width="1.2"/>
+<polygon points="250.0,285.0 304.0,285.0 304.0,299.0 296.0,307.0 250.0,307.0" fill="#EEF0F3" stroke="#6B7280" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="257.0" y="301.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" font-weight="700">break</text>
+<text x="314.0" y="308.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[HazirMi == false]  (API anahtarı tanımlı değil)</text>
+<path d="M317.0,334.5 L306.0,340.0 L317.0,345.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="309.9" y="321.5" width="280.2" height="16.5" fill="white"/>
+<text x="450.0" y="333.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >IsKuraliException("API anahtarı tanımlı değil...")</text>
+<polygon points="874.0,395.0 863.0,399.9 863.0,390.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="647.4" y="376.5" width="185.2" height="16.5" fill="white"/>
+<text x="740.0" y="388.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >IsEmirleri.DetayliGetirAsync(id)</text>
+<polygon points="1124.0,422.0 1113.0,426.9 1113.0,417.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="881.7" y="403.5" width="246.6" height="16.5" fill="white"/>
+<text x="1005.0" y="415.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >SELECT iş emri + araç + müşteri + kalemler</text>
+<path d="M897.0,449.5 L886.0,455.0 L897.0,460.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="979.2" y="436.5" width="51.5" height="16.5" fill="white"/>
+<text x="1005.0" y="448.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >satırlar</text>
+<path d="M617.0,479.5 L606.0,485.0 L617.0,490.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="719.2" y="466.5" width="41.6" height="16.5" fill="white"/>
+<text x="740.0" y="478.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >isEmri</text>
+<polygon points="874.0,515.0 863.0,520.0 863.0,510.1" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="633.3" y="496.5" width="213.5" height="16.5" fill="white"/>
+<text x="740.0" y="508.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >IsEmirleri.AracGecmisiAsync(aracId)</text>
+<polygon points="1124.0,542.0 1113.0,547.0 1113.0,537.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="912.4" y="523.5" width="185.2" height="16.5" fill="white"/>
+<text x="1005.0" y="535.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >SELECT aracın önceki iş emirleri</text>
+<path d="M897.0,569.5 L886.0,575.0 L897.0,580.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="979.2" y="556.5" width="51.5" height="16.5" fill="white"/>
+<text x="1005.0" y="568.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >satırlar</text>
+<path d="M617.0,599.5 L606.0,605.0 L617.0,610.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="701.1" y="586.5" width="77.8" height="16.5" fill="white"/>
+<text x="740.0" y="598.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >son 5 iş emri</text>
+<polygon points="612.0,652.0 623.0,647.0 623.0,657.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="653.0" y="632.5" width="262.4" height="16.5" fill="white"/>
+<text x="656.0" y="644.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >IstemOlustur(isEmri, gecmis)  — Türkçe istem</text>
+<polygon points="1344.0,690.0 1333.0,695.0 1333.0,685.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="760.9" y="671.5" width="428.3" height="16.5" fill="white"/>
+<text x="975.0" y="683.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Beta.Messages.Create(model, sistem istemi, istem, JSON şeması, fallbacks)</text>
+<path d="M617.0,729.5 L606.0,735.0 L617.0,740.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="881.1" y="716.5" width="187.7" height="16.5" fill="white"/>
+<text x="975.0" y="728.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >yanıt: JSON metni + stop_reason</text>
+<rect x="250.0" y="755.0" width="1190.0" height="129.0" rx="0" ry="0" fill="none" stroke="#6B7280" stroke-width="1.2"/>
+<polygon points="250.0,755.0 286.2,755.0 286.2,769.0 278.2,777.0 250.0,777.0" fill="#EEF0F3" stroke="#6B7280" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="257.0" y="771.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" font-weight="700">alt</text>
+<text x="296.2" y="778.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[HTTP 401 / 429 / 529 / bağlantı hatası]  veya  [stop_reason = refusal | max_tokens]</text>
+<line x1="250.0" y1="828.0" x2="1440.0" y2="828.0" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="6 4"/>
+<text x="260.0" y="842.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[else]</text>
+<path d="M317.0,804.5 L306.0,810.0 L317.0,815.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="329.9" y="791.5" width="240.1" height="16.5" fill="white"/>
+<text x="450.0" y="803.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >IsKuraliException(anlaşılır Türkçe mesaj)</text>
+<polygon points="612.0,876.0 623.0,871.0 623.0,881.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="653.0" y="856.5" width="361.4" height="16.5" fill="white"/>
+<text x="656.0" y="868.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >YanitiCoz(json) → ArizaTeshisi  (şema dışıysa IsKuraliException)</text>
+<polygon points="874.0,915.0 863.0,920.0 863.0,910.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="561.0" y="896.5" width="357.9" height="16.5" fill="white"/>
+<text x="740.0" y="908.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >GetirAsync(id);  YapayZekaOnerisi = teshis.MetinOlarakBicimle()</text>
+<polygon points="874.0,945.0 863.0,950.0 863.0,940.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="698.1" y="926.5" width="83.7" height="16.5" fill="white"/>
+<text x="740.0" y="938.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >KaydetAsync()</text>
+<polygon points="1124.0,972.0 1113.0,977.0 1113.0,967.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="865.4" y="953.5" width="279.2" height="16.5" fill="white"/>
+<text x="1005.0" y="965.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >UPDATE "IsEmirleri" SET "YapayZekaOnerisi" = ...</text>
+<path d="M897.0,994.5 L886.0,1000.0 L897.0,1005.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="983.9" y="981.5" width="42.1" height="16.5" fill="white"/>
+<text x="1005.0" y="993.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >1 satır</text>
+<path d="M617.0,1024.5 L606.0,1030.0 L617.0,1035.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="717.9" y="1011.5" width="44.2" height="16.5" fill="white"/>
+<text x="740.0" y="1023.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >tamam</text>
+<path d="M317.0,1064.5 L306.0,1070.0 L317.0,1075.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="412.8" y="1051.5" width="74.3" height="16.5" fill="white"/>
+<text x="450.0" y="1063.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >ArizaTeshisi</text>
+<rect x="40.0" y="1088.0" width="520.0" height="62.0" rx="0" ry="0" fill="none" stroke="#6B7280" stroke-width="1.2"/>
+<polygon points="40.0,1088.0 79.6,1088.0 79.6,1102.0 71.6,1110.0 40.0,1110.0" fill="#EEF0F3" stroke="#6B7280" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="47.0" y="1104.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D232E" text-anchor="start" font-weight="700">opt</text>
+<text x="89.6" y="1110.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#D97706" text-anchor="start" font-weight="700">[GuvenlikUyarisi dolu]</text>
+<polygon points="80.0,1135.0 91.0,1130.0 91.0,1140.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="102.6" y="1116.5" width="168.8" height="16.5" fill="white"/>
+<text x="187.0" y="1128.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="middle" >Mesaj.Uyari(güvenlik uyarısı)</text>
+<polygon points="312.0,1189.0 323.0,1184.0 323.0,1194.0" fill="#3A4150" stroke="#3A4150" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="353.0" y="1169.5" width="227.3" height="16.5" fill="white"/>
+<text x="356.0" y="1181.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#1D232E" text-anchor="start" >CloseOverlayForm();  await YukleAsync()</text>
+<path d="M91.0,1209.5 L80.0,1215.0 L91.0,1220.5" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="114.2" y="1196.5" width="145.6" height="16.5" fill="white"/>
+<text x="187.0" y="1208.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5B6470" text-anchor="middle" >öneri sekmede gösterilir</text>
+</svg>

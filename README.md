@@ -28,6 +28,24 @@ teslim edilene kadar geçen tüm süreç **iş emri** üzerinden takip edilir:
 | 👨‍🔧 **Personel** (yönetici) | Ekle / düzenle, şifre sıfırlama, aktif/pasif (silme yok) |
 | 🎨 **Görünüm** | DevExpress Ribbon arayüzü, tema ve renk paleti seçimi (kalıcı) |
 
+## 📸 Ekran Görüntüleri
+
+**Gösterge paneli**: açık işler, kritik stok, ciro ve usta performansı
+![Gösterge paneli](docs/ekran_goruntuleri/gosterge_paneli.png)
+
+**İş emri detayı**: yalnızca geçerli durum geçişleri düğme olarak çıkar; kalemler, tutar özeti, yapay zekâ sekmesi
+![İş emri detayı](docs/ekran_goruntuleri/is_emri_detay.png)
+
+| İş emirleri listesi | Parça ve stok |
+|---|---|
+| ![İş emirleri](docs/ekran_goruntuleri/is_emirleri.png) | ![Parçalar](docs/ekran_goruntuleri/parcalar.png) |
+
+| Giriş ekranı | İlk açılışta bağlantı ayarları | PDF çıktı (XtraReports) |
+|---|---|---|
+| ![Giriş](docs/ekran_goruntuleri/giris.png) | ![Bağlantı ayarları](docs/ekran_goruntuleri/baglanti_ayarlari.png) | ![PDF](docs/ekran_goruntuleri/pdf_cikti.png) |
+
+> Raporların üstündeki kırmızı yazı DevExpress deneme sürümünün filigranıdır.
+
 ## 🛠️ Kullanılan Teknolojiler
 - C# / .NET 10, Windows Forms
 - Visual Studio 2026
@@ -67,7 +85,7 @@ tests/
 ## 💿 Kurulum (setup.exe ile)
 
 1. Bilgisayarda **PostgreSQL 15+** kurulu olmalıdır ([indir](https://www.postgresql.org/download/windows/)). Veritabanını elle oluşturmaya gerek yoktur.
-2. `OtoServis_Kurulum_1.0.0.exe` dosyasını çalıştırın → "Tüm kullanıcılar için" (yönetici izni) ya da "Yalnızca benim için" seçin → sihirbazı izleyin. .NET ayrıca kurulmaz (pakete dahildir).
+2. [Releases](https://github.com/gencnurbeyda/oto-servis-is-emri-takibi/releases/latest) sayfasından indirdiğiniz `OtoServis_Kurulum_1.0.0.exe` dosyasını çalıştırın → "Tüm kullanıcılar için" (yönetici izni) ya da "Yalnızca benim için" seçin → sihirbazı izleyin. .NET ayrıca kurulmaz (pakete dahildir).
 3. Program ilk açıldığında **Veritabanı Bağlantı Ayarları** penceresi gelir: sunucu, kullanıcı ve şifreyi girip *Bağlantıyı Test Et* → *Kaydet*. Ayarlar `%APPDATA%\OtoServis\appsettings.Local.json` dosyasına yazılır; kurulum paketinde hiçbir şifre bulunmaz.
 4. İlk yönetici hesabını oluşturun ve giriş yapın.
 
@@ -108,6 +126,22 @@ sahte bir alt sınıfla test edilir.
 
 8 tablo: `Musteriler`, `Araclar`, `Personeller`, `ParcaKategorileri`, `Parcalar`, `IsEmirleri`,
 `IsKalemleri` (TPH: parça + işçilik kalemleri), `IsEmriDurumGecmisleri`.
+
+![ER diyagramı](docs/diyagramlar/png/er_diyagrami.png)
+
+## 📐 Diyagramlar ve Rapor
+
+- 📄 **Proje raporu (PDF):** [docs/rapor/Oto_Servis_Is_Emri_Takibi_Rapor.pdf](docs/rapor/Oto_Servis_Is_Emri_Takibi_Rapor.pdf)
+- UML ve proje planı ([docs/diyagramlar/png](docs/diyagramlar/png)):
+  [Sınıf](docs/diyagramlar/png/uml_sinif.png) ·
+  [Kullanım senaryosu](docs/diyagramlar/png/uml_kullanim_senaryosu.png) ·
+  [Aktivite](docs/diyagramlar/png/uml_aktivite.png) ·
+  [Sıralama](docs/diyagramlar/png/uml_sira.png) ·
+  [Etkileşim genel bakış](docs/diyagramlar/png/uml_etkilesim.png) ·
+  [Durum makinesi](docs/diyagramlar/png/uml_durum.png) ·
+  [GANTT](docs/diyagramlar/png/gantt.png)
+
+Diyagramlar Python betikleriyle SVG olarak üretilir (`docs/diyagramlar/*.py`), `cevir.sh` ile PNG'ye çevrilir.
 
 ## 🤖 Yapay Zekâ Kullanımı Beyanı
 - **Ürün içinde:** Arıza teşhis önerisi Anthropic Claude API (resmî C# SDK, yapılandırılmış JSON çıktı) ile üretilir; öneri bilgi amaçlıdır, kararı usta verir.
